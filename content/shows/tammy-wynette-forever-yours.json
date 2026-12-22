@@ -26,8 +26,13 @@
   "types": [
     "concert-film"
   ],
+  "seoTitle": "Tammy Wynette tribute at the Ryman | Emphasis Films",
   "roleSummary": "Emphasis provided the multi-camera video production for Tammy Wynette: Forever Yours, an all-star tribute recorded at the Ryman Auditorium on March 30, 2026.",
   "sections": [
+    {
+      "heading": "The shoot",
+      "body": "The shoot used 11 cameras, two jibs, Steadicam, Fujinon Duvo long lenses and handhelds."
+    },
     {
       "heading": "PBS premiere",
       "body": "The program premiered on PBS's Great Performances on October 23, 2026. It was directed by Donald Carr and is a production of TH Entertainment in association with WORKS Entertainment, Concord Originals and Craft Recordings."
@@ -37,6 +42,10 @@
       "body": "Performers include Wynonna Judd, Ann Wilson, Patty Griffin, Lorrie Morgan, Gretchen Wilson, Terri Clark, KT Tunstall, The War and Treaty and Brittney Spencer."
     }
   ],
+  "embed": {
+    "url": "https://www.youtube.com/watch?v=LCPCwR9Llo8",
+    "title": "A Star-Studded Tribute to Tammy Wynette | FULL CONCERT"
+  },
   "watch": {
     "label": "PBS Great Performances",
     "url": "https://www.pbs.org/wnet/gperf/tammy-wynette-forever-yours-about/18063/"
@@ -62,5 +71,6 @@
       "title": "Tammy Wynette Tribute 'Forever Yours' Set For March 30 At Ryman",
       "url": "https://musicrow.com/2026/03/tammy-wynette-tribute-forever-yours-set-for-march-30-at-ryman/"
     }
-  ]
+  ],
+  "seoDescription": "Tammy Wynette tribute at the Ryman in Nashville. Emphasis provided multi-camera video production for the PBS concert."
 }

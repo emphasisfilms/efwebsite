@@ -4,19 +4,28 @@
   "caseStudy": true,
   "featured": false,
   "order": 17,
-  "galleries": ["live-streaming"],
-  "galleryOrder": { "live-streaming": 7 },
+  "galleries": [
+    "live-streaming"
+  ],
+  "galleryOrder": {
+    "live-streaming": 7
+  },
   "artist": "Pat Green & Friends",
   "title": "Texas Flood Relief at Globe Life Field",
   "cardTitle": "Pat Green & Friends",
-  "cardVenue": "Globe Life Field · Texas Flood Relief",
+  "cardVenue": "Globe Life Field \u00b7 Texas Flood Relief",
   "cardType": "Benefit Live Stream",
   "venue": "Globe Life Field",
   "city": "Arlington, TX",
   "showDate": "2025-07-16",
   "showDateLabel": "July 16, 2025",
-  "services": ["Live Stream"],
-  "types": ["live-stream"],
+  "services": [
+    "Live Stream"
+  ],
+  "types": [
+    "live-stream"
+  ],
+  "seoTitle": "Pat Green flood relief stream, Arlington | Emphasis Films",
   "roleSummary": "After the July 2025 Hill Country floods took the lives of Pat Green's brother, sister-in-law and two nephews, Emphasis live streamed the benefit from Globe Life Field. The stream was free to watch worldwide, with Miranda Lambert, Jon Pardi and others, and the evening raised over $1 million for flood relief.",
   "hero": "assets/images/showcase/pat-green-benefit.jpg",
   "heroAlt": "Pat Green flood relief benefit at Globe Life Field",
@@ -45,5 +54,6 @@
       "title": "Watch the stream",
       "url": "https://www.youtube.com/watch?v=1FRpUE9Gv88"
     }
-  ]
+  ],
+  "seoDescription": "Pat Green and Friends benefit stream at Globe Life Field in Arlington. Emphasis live streamed the Texas flood relief concert."
 }

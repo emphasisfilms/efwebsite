@@ -13,9 +13,14 @@
   "venue": "The Theater at MGM National Harbor",
   "showDate": "2020-12-10",
   "showDateEnd": "2020-12-20",
-  "showDateLabel": "December 10–20, 2020",
-  "services": ["Live Stream"],
-  "types": ["live-stream"],
+  "showDateLabel": "December 10\u201320, 2020",
+  "services": [
+    "Live Stream"
+  ],
+  "types": [
+    "live-stream"
+  ],
+  "seoTitle": "Straight No Chaser holiday stream | Emphasis Films",
   "roleSummary": "With touring shut down, Emphasis was the video production company for Straight No Chaser's holiday residency and live streamed all ten shows to ticketed audiences at home.",
   "sections": [
     {
@@ -34,5 +39,6 @@
       "title": "Social Christmasing livestream listing",
       "url": "https://www.jambase.com/livestreams/straight-no-chaser-20201220"
     }
-  ]
+  ],
+  "seoDescription": "Straight No Chaser holiday streams from the Theater at MGM National Harbor. Emphasis live streamed all ten residency shows."
 }

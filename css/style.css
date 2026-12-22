@@ -1187,6 +1187,15 @@ button:focus-visible {
     background: #000;
 }
 
+.case-hero-embed {
+    padding-top: 5.5rem;
+}
+
+.case-hero-embed .case-embed {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
 .case-title {
     padding-top: 2rem;
     padding-bottom: 0.5rem;
@@ -1364,6 +1373,27 @@ button:focus-visible {
 
 .case-next a:hover .case-next-title {
     color: var(--color-accent);
+}
+
+.case-contact {
+    padding: 0 24px 3rem;
+    color: var(--color-text-muted);
+}
+
+.case-contact a,
+.case-service a {
+    color: var(--color-text);
+    border-bottom: 1px solid #3a3a3a;
+}
+
+.case-contact a:hover,
+.case-service a:hover {
+    color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+}
+
+.case-service {
+    margin-bottom: 0.75rem;
 }
 
 .press-case {

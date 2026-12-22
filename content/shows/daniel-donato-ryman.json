@@ -10,12 +10,19 @@
   "cardTitle": "Daniel Donato",
   "cardVenue": "Ryman Auditorium and Robert's Western World",
   "cardType": "Concert Film",
-  "venues": ["Ryman Auditorium", "Robert's Western World"],
+  "venues": [
+    "Ryman Auditorium",
+    "Robert's Western World"
+  ],
   "city": "Nashville",
   "showDate": "2025-08-22",
   "showDateLabel": "August 22, 2025",
-  "services": ["Video production"],
-  "types": ["concert-film"],
+  "services": [
+    "Video production"
+  ],
+  "types": [
+    "concert-film"
+  ],
   "roleSummary": "Emphasis was the video production company for both Ryman sets and the Robert's Western World set.",
   "sections": [
     {
@@ -34,5 +41,6 @@
       "title": "Daniel Donato Plays 3 Shows In 1 Day To Celebrate Ryman Headlining Debut [Videos/Audio]",
       "url": "https://liveforlivemusic.com/news/daniel-donato-ryman-headlining-debut-8-22-25/"
     }
-  ]
+  ],
+  "seoDescription": "Daniel Donato video production at the Ryman and Robert's Western World in Nashville, including both Ryman sets."
 }

@@ -10,7 +10,10 @@ const {
   asArray,
   parseShowDate,
   ALLOWED_TYPES,
-  imageExists
+  imageExists,
+  publishedShows,
+  seoTitleFor,
+  seoDescriptionFor
 } = require('./lib');
 
 const errors = [];
@@ -130,6 +133,11 @@ function validateShow(show, seen) {
     if (show.watch.url) checkUrl(file, 'watch.url', show.watch.url);
     if (show.watch.embedUrl) checkUrl(file, 'watch.embedUrl', show.watch.embedUrl);
   }
+  if (show.embed) {
+    if (!isNonEmptyString(show.embed.url)) fail(file, 'embed.url is required when embed is set');
+    else checkUrl(file, 'embed.url', show.embed.url);
+    if (!isNonEmptyString(show.embed.title)) fail(file, 'embed.title is required when embed is set');
+  }
 
   asArray(show.press).forEach((item, i) => {
     if (!item || !isNonEmptyString(item.url)) {
@@ -236,6 +244,21 @@ function main() {
     });
   };
   if (fs.existsSync(contentDir)) walk(contentDir);
+
+  const titles = new Map();
+  const descriptions = new Map();
+  publishedShows(shows).filter((show) => show.caseStudy).forEach((show) => {
+    const title = seoTitleFor(show);
+    const description = seoDescriptionFor(show);
+    if (title.length > 70) fail(show.__file, `title tag is ${title.length} characters; keep it at 70 or under`);
+    if (description.length < 50 || description.length > 160) {
+      fail(show.__file, `meta description is ${description.length} characters; keep it between 50 and 160`);
+    }
+    if (titles.has(title)) fail(show.__file, `duplicate title tag also used by ${titles.get(title)}`);
+    if (descriptions.has(description)) fail(show.__file, `duplicate meta description also used by ${descriptions.get(description)}`);
+    titles.set(title, show.__file);
+    descriptions.set(description, show.__file);
+  });
 
   if (errors.length) {
     console.error(`Validation failed (${errors.length}):`);

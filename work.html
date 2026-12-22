@@ -13,6 +13,8 @@
     <meta property="og:url" content="https://www.emphasisfilms.com/work.html">
     <meta property="og:image" content="https://www.emphasisfilms.com/assets/images/hero-poster.jpg">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Work | Emphasis Films">
+    <meta name="twitter:description" content="Emphasis Films&#39; work — concert films, live streams, touring video, and Steadicam for artists from clubs to stadiums.">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="stylesheet" href="css/style.css?v=6">
@@ -63,25 +65,45 @@
         <div class="container">
             <div class="work-filters" data-work-filters>
                 <div class="filter-group" role="group" aria-label="Filter by type of work">
-                    <button type="button" class="filter-btn is-active" data-filter-type="all" aria-pressed="true">All work</button>
-                    <button type="button" class="filter-btn" data-filter-type="live-stream" aria-pressed="false">Live stream</button>
-                    <button type="button" class="filter-btn" data-filter-type="concert-film" aria-pressed="false">Concert film</button>
-                    <button type="button" class="filter-btn" data-filter-type="touring-imag" aria-pressed="false">Touring / IMAG</button>
-                    <button type="button" class="filter-btn" data-filter-type="steadicam" aria-pressed="false">Steadicam</button>
+                    <a class="filter-btn is-active" href="work.html" data-filter-type="all">All work</a>
+                    <a class="filter-btn" href="work.html#type-live-stream" data-filter-type="live-stream">Live stream</a>
+                    <a class="filter-btn" href="work.html#type-concert-film" data-filter-type="concert-film">Concert film</a>
+                    <a class="filter-btn" href="work.html#type-touring-imag" data-filter-type="touring-imag">Touring / IMAG</a>
+                    <a class="filter-btn" href="work.html#type-steadicam" data-filter-type="steadicam">Steadicam</a>
                 </div>
                 <div class="filter-group" role="group" aria-label="Filter by show year">
-                    <button type="button" class="filter-btn is-active" data-filter-year="all" aria-pressed="true">All years</button>
-                    <button type="button" class="filter-btn" data-filter-year="2026" aria-pressed="false">2026</button>
-                    <button type="button" class="filter-btn" data-filter-year="2025" aria-pressed="false">2025</button>
-                    <button type="button" class="filter-btn" data-filter-year="2024" aria-pressed="false">2024</button>
-                    <button type="button" class="filter-btn" data-filter-year="2023" aria-pressed="false">2023</button>
-                    <button type="button" class="filter-btn" data-filter-year="2022" aria-pressed="false">2022</button>
-                    <button type="button" class="filter-btn" data-filter-year="2020" aria-pressed="false">2020</button>
+                    <a class="filter-btn is-active" href="work.html" data-filter-year="all">All years</a>
+                    <a class="filter-btn" href="work.html#year-2026" data-filter-year="2026">2026</a>
+                    <a class="filter-btn" href="work.html#year-2025" data-filter-year="2025">2025</a>
+                    <a class="filter-btn" href="work.html#year-2024" data-filter-year="2024">2024</a>
+                    <a class="filter-btn" href="work.html#year-2023" data-filter-year="2023">2023</a>
+                    <a class="filter-btn" href="work.html#year-2022" data-filter-year="2022">2022</a>
+                    <a class="filter-btn" href="work.html#year-2020" data-filter-year="2020">2020</a>
+                </div>
+                <div class="filter-group" role="group" aria-label="Filter by venue">
+                    <a class="filter-btn is-active" href="work.html" data-filter-venue="all">All venues</a>
+                    <a class="filter-btn" href="work.html#venue-ryman-auditorium" data-filter-venue="ryman auditorium">Ryman Auditorium</a>
+                    <a class="filter-btn" href="work.html#venue-the-clancy-world-tour" data-filter-venue="the clancy world tour">The Clancy World Tour</a>
+                    <a class="filter-btn" href="work.html#venue-pine-knob-music-theatre" data-filter-venue="pine knob music theatre">Pine Knob Music Theatre</a>
+                    <a class="filter-btn" href="work.html#venue-category-10" data-filter-venue="category 10">Category 10</a>
+                    <a class="filter-btn" href="work.html#venue-the-caverns" data-filter-venue="the caverns">The Caverns</a>
+                    <a class="filter-btn" href="work.html#venue-cat-s-cradle" data-filter-venue="cat&#39;s cradle">Cat&#39;s Cradle</a>
+                    <a class="filter-btn" href="work.html#venue-delta-center" data-filter-venue="delta center">Delta Center</a>
+                    <a class="filter-btn" href="work.html#venue-luckenbach-dancehall" data-filter-venue="luckenbach dancehall">Luckenbach Dancehall</a>
+                    <a class="filter-btn" href="work.html#venue-globe-life-field" data-filter-venue="globe life field">Globe Life Field</a>
+                    <a class="filter-btn" href="work.html#venue-red-rocks" data-filter-venue="red rocks">Red Rocks</a>
+                    <a class="filter-btn" href="work.html#venue-leader-bank-pavilion" data-filter-venue="leader bank pavilion">Leader Bank Pavilion</a>
+                    <a class="filter-btn" href="work.html#venue-the-theater-at-mgm-national-harbor" data-filter-venue="the theater at mgm national harbor">The Theater at MGM National Harbor</a>
+                    <a class="filter-btn" href="work.html#venue-motorcity-casino" data-filter-venue="motorcity casino">MotorCity Casino</a>
+                    <a class="filter-btn" href="work.html#venue-the-lyric" data-filter-venue="the lyric">The Lyric</a>
+                    <a class="filter-btn" href="work.html#venue-the-eastern" data-filter-venue="the eastern">The Eastern</a>
+                    <a class="filter-btn" href="work.html#venue-brown-county-music-center" data-filter-venue="brown county music center">Brown County Music Center</a>
+                    <a class="filter-btn" href="work.html#venue-brooklyn-bowl-nashville" data-filter-venue="brooklyn bowl nashville">Brooklyn Bowl Nashville</a>
                 </div>
             </div>
             <p class="work-filter-empty" hidden>No shows match these filters.</p>
             <div class="work-grid">
-                <div class="work-item work-item-noimage" data-types="concert-film" data-years="2026">
+                <div class="work-item work-item-noimage" data-types="concert-film" data-years="2026" data-venue="ryman auditorium">
                     <div class="work-thumbnail">
                         <div class="work-thumbnail-empty" aria-hidden="true"></div>
                     </div>
@@ -92,7 +114,7 @@
                     </div>
                     <span class="work-type">Concert Film</span>
                 </div>
-                <a href="shows/twenty-one-pilots-clancy-imax.html" class="work-item" data-types="steadicam" data-years="2024 2025 2026">
+                <a href="shows/twenty-one-pilots-clancy-imax.html" class="work-item" data-types="steadicam" data-years="2024 2025 2026" data-venue="the clancy world tour">
                     <div class="work-thumbnail">
                         <img src="assets/images/derived/twenty-one-pilots-960.jpg" alt="Twenty One Pilots" width="960" height="540">
                     </div>
@@ -103,7 +125,7 @@
                     </div>
                     <span class="work-type">Steadicam</span>
                 </a>
-                <div class="work-item work-item-noimage" data-types="live-stream" data-years="2026">
+                <div class="work-item work-item-noimage" data-types="live-stream" data-years="2026" data-venue="pine knob music theatre">
                     <div class="work-thumbnail">
                         <div class="work-thumbnail-empty" aria-hidden="true"></div>
                     </div>
@@ -114,9 +136,9 @@
                     </div>
                     <span class="work-type">Live Stream</span>
                 </div>
-                <a href="shows/red-clay-strays-category-10.html" class="work-item" data-types="live-stream" data-years="2026">
+                <a href="shows/red-clay-strays-category-10.html" class="work-item" data-types="live-stream" data-years="2026" data-venue="category 10">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/red-clay-strays-960.jpg" alt="The Red Clay Strays at Category 10" width="960" height="540">
+                        <img src="assets/images/derived/red-clay-strays-960.jpg" alt="The Red Clay Strays at Category 10" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>The Red Clay Strays</h3>
@@ -125,9 +147,9 @@
                     </div>
                     <span class="work-type">Live Stream</span>
                 </a>
-                <a href="https://www.nugs.net/live-download-of-umphreys-mcgee-the-caverns-pelham-tn-05-24-2026-mp3-flac-or-online-music-streaming/48605.html" target="_blank" rel="noopener noreferrer" class="work-item" data-types="live-stream" data-years="2026">
+                <a href="https://www.nugs.net/live-download-of-umphreys-mcgee-the-caverns-pelham-tn-05-24-2026-mp3-flac-or-online-music-streaming/48605.html" target="_blank" rel="noopener noreferrer" class="work-item" data-types="live-stream" data-years="2026" data-venue="the caverns">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/umphreys-mcgee-960.jpg" alt="Umphrey&#39;s McGee at The Caverns" width="960" height="540">
+                        <img src="assets/images/derived/umphreys-mcgee-960.jpg" alt="Umphrey&#39;s McGee at The Caverns" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Umphrey&#39;s McGee</h3>
@@ -136,7 +158,7 @@
                     </div>
                     <span class="work-type">Live Stream</span>
                 </a>
-                <a href="https://veeps.com/futureislands/13eb0de0-dadd-4c43-bc93-cdb26a1393c3" target="_blank" rel="noopener noreferrer" class="work-item work-item-noimage" data-types="live-stream" data-years="2026">
+                <a href="https://veeps.com/futureislands/13eb0de0-dadd-4c43-bc93-cdb26a1393c3" target="_blank" rel="noopener noreferrer" class="work-item work-item-noimage" data-types="live-stream" data-years="2026" data-venue="cat&#39;s cradle">
                     <div class="work-thumbnail">
                         <div class="work-thumbnail-empty" aria-hidden="true"></div>
                     </div>
@@ -147,7 +169,7 @@
                     </div>
                     <span class="work-type">Live Stream</span>
                 </a>
-                <a href="shows/tammy-wynette-forever-yours.html" class="work-item work-item-noimage" data-types="concert-film" data-years="2026">
+                <a href="shows/tammy-wynette-forever-yours.html" class="work-item work-item-noimage" data-types="concert-film" data-years="2026" data-venue="ryman auditorium">
                     <div class="work-thumbnail">
                         <div class="work-thumbnail-empty" aria-hidden="true"></div>
                     </div>
@@ -158,9 +180,9 @@
                     </div>
                     <span class="work-type">Concert Film</span>
                 </a>
-                <a href="shows/ben-rector-delta-center.html" class="work-item" data-types="touring-imag concert-film" data-years="2025">
+                <a href="shows/ben-rector-delta-center.html" class="work-item" data-types="touring-imag concert-film" data-years="2025" data-venue="delta center">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/ben-rector-960.jpg" alt="Ben Rector at the Delta Center" width="960" height="540">
+                        <img src="assets/images/derived/ben-rector-960.jpg" alt="Ben Rector at the Delta Center" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Ben Rector</h3>
@@ -169,9 +191,9 @@
                     </div>
                     <span class="work-type">IMAG &amp; Concert Film</span>
                 </a>
-                <a href="shows/pat-green-luckenbach-dancehall.html" class="work-item" data-types="concert-film" data-years="2025">
+                <a href="shows/pat-green-luckenbach-dancehall.html" class="work-item" data-types="concert-film" data-years="2025" data-venue="luckenbach dancehall">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/pat-green-960.jpg" alt="Pat Green at Luckenbach Dancehall" width="960" height="540">
+                        <img src="assets/images/derived/pat-green-960.jpg" alt="Pat Green at Luckenbach Dancehall" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Pat Green</h3>
@@ -180,7 +202,7 @@
                     </div>
                     <span class="work-type">Concert Film</span>
                 </a>
-                <a href="shows/daniel-donato-ryman.html" class="work-item work-item-noimage" data-types="concert-film" data-years="2025">
+                <a href="shows/daniel-donato-ryman.html" class="work-item work-item-noimage" data-types="concert-film" data-years="2025" data-venue="ryman auditorium">
                     <div class="work-thumbnail">
                         <div class="work-thumbnail-empty" aria-hidden="true"></div>
                     </div>
@@ -191,9 +213,9 @@
                     </div>
                     <span class="work-type">Concert Film</span>
                 </a>
-                <a href="shows/pat-green-texas-flood-relief.html" class="work-item" data-types="live-stream" data-years="2025">
+                <a href="shows/pat-green-texas-flood-relief.html" class="work-item" data-types="live-stream" data-years="2025" data-venue="globe life field">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/pat-green-benefit-960.jpg" alt="Pat Green flood relief benefit at Globe Life Field" width="960" height="540">
+                        <img src="assets/images/derived/pat-green-benefit-960.jpg" alt="Pat Green flood relief benefit at Globe Life Field" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Pat Green &amp; Friends</h3>
@@ -202,9 +224,9 @@
                     </div>
                     <span class="work-type">Benefit Live Stream</span>
                 </a>
-                <a href="shows/tedeschi-trucks-band-red-rocks.html" class="work-item" data-types="live-stream touring-imag" data-years="2023 2024 2025">
+                <a href="shows/tedeschi-trucks-band-red-rocks.html" class="work-item" data-types="live-stream touring-imag" data-years="2023 2024 2025" data-venue="red rocks">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/tedeschi-trucks-band-960.jpg" alt="Tedeschi Trucks Band at Red Rocks" width="960" height="540">
+                        <img src="assets/images/derived/tedeschi-trucks-band-960.jpg" alt="Tedeschi Trucks Band at Red Rocks" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Tedeschi Trucks Band</h3>
@@ -213,7 +235,7 @@
                     </div>
                     <span class="work-type">Live Stream &amp; IMAG</span>
                 </a>
-                <a href="shows/john-prine-you-got-gold.html" class="work-item work-item-noimage" data-types="live-stream" data-years="2022">
+                <a href="shows/john-prine-you-got-gold.html" class="work-item work-item-noimage" data-types="live-stream" data-years="2022" data-venue="ryman auditorium">
                     <div class="work-thumbnail">
                         <div class="work-thumbnail-empty" aria-hidden="true"></div>
                     </div>
@@ -224,9 +246,9 @@
                     </div>
                     <span class="work-type">Live Stream</span>
                 </a>
-                <a href="shows/fleet-foxes-live-on-boston-harbor.html" class="work-item" data-types="concert-film live-stream" data-years="2022">
+                <a href="shows/fleet-foxes-live-on-boston-harbor.html" class="work-item" data-types="concert-film live-stream" data-years="2022" data-venue="leader bank pavilion">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/fleet-foxes-960.jpg" alt="Fleet Foxes — Live on Boston Harbor" width="960" height="540">
+                        <img src="assets/images/derived/fleet-foxes-960.jpg" alt="Fleet Foxes — Live on Boston Harbor" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Fleet Foxes</h3>
@@ -235,7 +257,7 @@
                     </div>
                     <span class="work-type">Concert Film</span>
                 </a>
-                <a href="shows/straight-no-chaser-social-christmasing.html" class="work-item work-item-noimage" data-types="live-stream" data-years="2020">
+                <a href="shows/straight-no-chaser-social-christmasing.html" class="work-item work-item-noimage" data-types="live-stream" data-years="2020" data-venue="the theater at mgm national harbor">
                     <div class="work-thumbnail">
                         <div class="work-thumbnail-empty" aria-hidden="true"></div>
                     </div>
@@ -246,9 +268,9 @@
                     </div>
                     <span class="work-type">Live Stream</span>
                 </a>
-                <a href="shows/brian-culbertson-trilogy-tour.html" class="work-item" data-types="concert-film">
+                <a href="shows/brian-culbertson-trilogy-tour.html" class="work-item" data-types="concert-film" data-venue="motorcity casino">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/brian-culbertson-960.jpg" alt="Brian Culbertson — The Trilogy Tour: Live from Detroit" width="960" height="540">
+                        <img src="assets/images/derived/brian-culbertson-960.jpg" alt="Brian Culbertson — The Trilogy Tour: Live from Detroit" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Brian Culbertson</h3>
@@ -257,9 +279,9 @@
                     </div>
                     <span class="work-type">Concert Film</span>
                 </a>
-                <a href="https://veeps.com/ellalangley/1d1a416a-a2ba-4af5-be90-1a12dc34e113" target="_blank" rel="noopener noreferrer" class="work-item" data-types="live-stream">
+                <a href="https://veeps.com/ellalangley/1d1a416a-a2ba-4af5-be90-1a12dc34e113" target="_blank" rel="noopener noreferrer" class="work-item" data-types="live-stream" data-venue="ryman auditorium">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/ella-langley-960.jpg" alt="Ella Langley" width="960" height="540">
+                        <img src="assets/images/derived/ella-langley-960.jpg" alt="Ella Langley" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Ella Langley</h3>
@@ -268,9 +290,9 @@
                     </div>
                     <span class="work-type">Live Stream</span>
                 </a>
-                <a href="https://youtu.be/azLzZ7FITts?si=1-elTHMCw72JMPwV" target="_blank" rel="noopener noreferrer" class="work-item" data-types="concert-film">
+                <a href="https://youtu.be/azLzZ7FITts?si=1-elTHMCw72JMPwV" target="_blank" rel="noopener noreferrer" class="work-item" data-types="concert-film" data-venue="the lyric">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/jameson-rodgers-960.jpg" alt="Jameson Rodgers" width="960" height="540">
+                        <img src="assets/images/derived/jameson-rodgers-960.jpg" alt="Jameson Rodgers" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Jameson Rodgers</h3>
@@ -279,9 +301,9 @@
                     </div>
                     <span class="work-type">Concert Film</span>
                 </a>
-                <a href="https://youtu.be/XO6K6K4sOj0?si=bIAojPvcJ7Cjzr83" target="_blank" rel="noopener noreferrer" class="work-item" data-types="live-stream">
+                <a href="https://youtu.be/XO6K6K4sOj0?si=bIAojPvcJ7Cjzr83" target="_blank" rel="noopener noreferrer" class="work-item" data-types="live-stream" data-venue="the eastern">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/remi-wolf-960.jpg" alt="Remi Wolf" width="960" height="540">
+                        <img src="assets/images/derived/remi-wolf-960.jpg" alt="Remi Wolf" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Remi Wolf</h3>
@@ -290,9 +312,9 @@
                     </div>
                     <span class="work-type">Live Stream</span>
                 </a>
-                <a href="https://youtu.be/9yl9IyM1cp0?si=doxqB9QbAgkMV_nM" target="_blank" rel="noopener noreferrer" class="work-item" data-types="live-stream">
+                <a href="https://youtu.be/9yl9IyM1cp0?si=doxqB9QbAgkMV_nM" target="_blank" rel="noopener noreferrer" class="work-item" data-types="live-stream" data-venue="ryman auditorium">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/american-aquarium-960.jpg" alt="American Aquarium" width="960" height="540">
+                        <img src="assets/images/derived/american-aquarium-960.jpg" alt="American Aquarium" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>American Aquarium</h3>
@@ -301,9 +323,9 @@
                     </div>
                     <span class="work-type">Live Stream</span>
                 </a>
-                <div class="work-item" data-types="live-stream">
+                <div class="work-item" data-types="live-stream" data-venue="ryman auditorium">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/the-revivalists-960.jpg" alt="The Revivalists" width="960" height="540">
+                        <img src="assets/images/derived/the-revivalists-960.jpg" alt="The Revivalists" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>The Revivalists</h3>
@@ -312,9 +334,9 @@
                     </div>
                     <span class="work-type">Live Stream</span>
                 </div>
-                <div class="work-item" data-types="concert-film">
+                <div class="work-item" data-types="concert-film" data-venue="ryman auditorium">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/colony-house-960.jpg" alt="Colony House" width="960" height="540">
+                        <img src="assets/images/derived/colony-house-960.jpg" alt="Colony House" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Colony House</h3>
@@ -323,9 +345,9 @@
                     </div>
                     <span class="work-type">Concert Film</span>
                 </div>
-                <div class="work-item" data-types="concert-film">
+                <div class="work-item" data-types="concert-film" data-venue="brown county music center">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/halestorm-960.jpg" alt="Halestorm" width="960" height="540">
+                        <img src="assets/images/derived/halestorm-960.jpg" alt="Halestorm" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Halestorm</h3>
@@ -334,9 +356,9 @@
                     </div>
                     <span class="work-type">Concert Film</span>
                 </div>
-                <a href="https://www.youtube.com/watch?v=JGPSmCxtsMg" target="_blank" rel="noopener noreferrer" class="work-item" data-types="concert-film">
+                <a href="https://www.youtube.com/watch?v=JGPSmCxtsMg" target="_blank" rel="noopener noreferrer" class="work-item" data-types="concert-film" data-venue="brooklyn bowl nashville">
                     <div class="work-thumbnail">
-                        <img src="assets/images/derived/jake-wesley-rogers-960.jpg" alt="Jake Wesley Rogers at Brooklyn Bowl Nashville" width="960" height="540">
+                        <img src="assets/images/derived/jake-wesley-rogers-960.jpg" alt="Jake Wesley Rogers at Brooklyn Bowl Nashville" loading="lazy" width="960" height="540">
                     </div>
                     <div class="work-info">
                         <h3>Jake Wesley Rogers</h3>

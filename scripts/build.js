@@ -17,6 +17,14 @@ const {
   sortShows,
   caseStudyShows,
   embedUrlFor,
+  embedTitleFor,
+  heroEmbedHtml,
+  seoTitleFor,
+  seoDescriptionFor,
+  relatedShows,
+  serviceHref,
+  serviceLabel,
+  venueKey,
   absUrl,
   cardImage,
   navHtml,
@@ -89,12 +97,13 @@ function listHtml(items, render) {
 }
 
 function watchHtml(show) {
-  const embed = embedUrlFor(show);
   const watch = show.watch || {};
+  const heroUsesEmbed = show.embed && isNonEmptyString(show.embed.url) && !cardImage(show);
+  const embed = heroUsesEmbed ? null : embedUrlFor(show);
   const bits = [];
   if (embed) {
     bits.push(`<div class="case-embed">
-                <iframe src="${escapeAttr(embed)}" title="${escapeAttr(watch.label || `Watch ${show.artist}`)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <iframe src="${escapeAttr(embed)}" title="${escapeAttr(embedTitleFor(show))}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>`);
   }
   if (isNonEmptyString(watch.url)) {
@@ -118,33 +127,52 @@ function stillsHtml(show) {
 }
 
 function jsonLdFor(show) {
-  const data = {
-    '@context': 'https://schema.org',
-    '@type': 'Event',
-    name: `${show.artist}: ${show.title}`,
-    description: show.roleSummary || show.title,
-    url: `${SITE}/shows/${show.slug}.html`,
-    organizer: {
-      '@type': 'Organization',
-      name: 'Emphasis Films',
-      url: SITE
+  const graph = [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Emphasis Films', item: `${SITE}/` },
+        { '@type': 'ListItem', position: 2, name: 'Work', item: `${SITE}/work.html` },
+        { '@type': 'ListItem', position: 3, name: `${show.artist}: ${show.title}`, item: `${SITE}/shows/${show.slug}.html` }
+      ]
     }
-  };
-  if (show.showDate) data.startDate = show.showDate;
-  if (show.showDateEnd) data.endDate = show.showDateEnd;
-  const placeName = show.venue || asArray(show.venues)[0];
-  if (placeName || show.city) {
-    data.location = {
-      '@type': 'Place',
-      name: placeName || show.city
-    };
-    if (show.city) {
-      data.location.address = show.city;
-    }
+  ];
+  const embed = show.embed || {};
+  if (
+    isNonEmptyString(embed.url) &&
+    isNonEmptyString(embed.title) &&
+    isNonEmptyString(embed.description) &&
+    isNonEmptyString(embed.thumbnailUrl) &&
+    isNonEmptyString(embed.uploadDate)
+  ) {
+    graph.push({
+      '@type': 'VideoObject',
+      name: embed.title,
+      description: embed.description,
+      thumbnailUrl: embed.thumbnailUrl,
+      uploadDate: embed.uploadDate,
+      embedUrl: embedUrlFor({ embed }),
+      url: `${SITE}/shows/${show.slug}.html`
+    });
   }
-  if (show.hero) data.image = absUrl(show.hero);
-  if (show.watch && show.watch.url) data.sameAs = show.watch.url;
-  return data;
+  return { '@context': 'https://schema.org', '@graph': graph };
+}
+
+function relatedHtml(show, shows) {
+  const related = relatedShows(show, shows);
+  const service = `<p class="case-service"><a href="${escapeAttr(serviceHref(show, '../'))}">${escapeHtml(serviceLabel(show))}</a></p>`;
+  if (!related.length) return `        <section class="case-section">
+            <h2>Related work</h2>
+            ${service}
+        </section>\n`;
+  const links = related
+    .map((item) => `<li><a href="${escapeAttr(item.slug)}.html">${escapeHtml(item.artist)} — ${escapeHtml(item.title)}</a></li>`)
+    .join('');
+  return `        <section class="case-section">
+            <h2>Related work</h2>
+            ${service}
+            <ul class="case-list">${links}</ul>
+        </section>\n`;
 }
 
 function nextShowHtml(show, studies) {
@@ -162,14 +190,20 @@ function nextShowHtml(show, studies) {
 
 function caseStudyPage(show, studies) {
   const prefix = '../';
-  const title = `${show.artist}: ${show.title} | Emphasis Films`;
-  const description = show.roleSummary || `${show.artist} — ${show.title}. Emphasis Films.`;
+  const title = seoTitleFor(show);
+  const description = seoDescriptionFor(show);
   const canonical = `${SITE}/shows/${show.slug}.html`;
   const ogImage = show.hero ? absUrl(show.hero) : `${SITE}/assets/images/hero-poster.jpg`;
   const hero = cardImage(show)
     ? `    <header class="case-hero">
         <img src="../${escapeAttr(show.hero)}" alt="${escapeAttr(show.heroAlt || show.artist)}">
     </header>
+    <div class="case-title container">
+        <p class="case-kicker">${escapeHtml(show.artist)}</p>
+        <h1>${escapeHtml(show.title)}</h1>
+    </div>`
+    : heroEmbedHtml(show)
+      ? `${heroEmbedHtml(show)}
     <div class="case-title container">
         <p class="case-kicker">${escapeHtml(show.artist)}</p>
         <h1>${escapeHtml(show.title)}</h1>
@@ -216,6 +250,7 @@ function caseStudyPage(show, studies) {
     isNonEmptyString(item) ? `<li>${escapeHtml(item)}</li>` : ''
   );
   if (credits) body.push(section('Credits', credits));
+  body.push(relatedHtml(show, studies));
 
   return `${headHtml({
     title,
@@ -236,12 +271,7 @@ ${hero}
 ${body.join('\n')}        </div>
 ${nextShowHtml(show, studies)}    </main>
 
-    <section class="service-cta">
-        <div class="container">
-            <h2>Have a show worth capturing?</h2>
-            <a href="mailto:info@emphasisfilms.com" class="btn btn-primary">Get in Touch</a>
-        </div>
-    </section>
+    <p class="case-contact container">For a show of your own, <a href="../index.html#contact">contact Emphasis Films</a>.</p>
 
 ${footerHtml()}
 
@@ -254,21 +284,25 @@ ${footerHtml()}
 function filterBar(shows) {
   const presentTypes = new Set();
   const years = new Set();
+  const venues = [];
   shows.forEach((show) => {
     asArray(show.types).forEach((type) => presentTypes.add(type));
     yearsOf(show).forEach((year) => years.add(year));
+    const venue = venueKey(show);
+    const label = show.venue || (show.venues && show.venues[0]) || show.city || '';
+    if (venue && !venues.some((item) => item.key === venue)) venues.push({ key: venue, label });
   });
   const types = ALLOWED_TYPES.filter((type) => presentTypes.has(type));
   const typeButtons = ['all', ...types]
     .map((type) => {
       const label = type === 'all' ? 'All work' : TYPE_LABELS[type] || type;
-      return `<button type="button" class="filter-btn${type === 'all' ? ' is-active' : ''}" data-filter-type="${escapeAttr(type)}" aria-pressed="${type === 'all' ? 'true' : 'false'}">${escapeHtml(label)}</button>`;
+      return `<a class="filter-btn${type === 'all' ? ' is-active' : ''}" href="${type === 'all' ? 'work.html' : `work.html#type-${escapeAttr(type)}`}" data-filter-type="${escapeAttr(type)}">${escapeHtml(label)}</a>`;
     })
     .join('\n                    ');
   const yearButtons = ['all', ...[...years].sort((a, b) => b - a)]
     .map((year) => {
       const label = year === 'all' ? 'All years' : String(year);
-      return `<button type="button" class="filter-btn${year === 'all' ? ' is-active' : ''}" data-filter-year="${escapeAttr(String(year))}" aria-pressed="${year === 'all' ? 'true' : 'false'}">${escapeHtml(label)}</button>`;
+      return `<a class="filter-btn${year === 'all' ? ' is-active' : ''}" href="${year === 'all' ? 'work.html' : `work.html#year-${escapeAttr(String(year))}`}" data-filter-year="${escapeAttr(String(year))}">${escapeHtml(label)}</a>`;
     })
     .join('\n                    ');
 
@@ -279,12 +313,16 @@ function filterBar(shows) {
                 <div class="filter-group" role="group" aria-label="Filter by show year">
                     ${yearButtons}
                 </div>
+                <div class="filter-group" role="group" aria-label="Filter by venue">
+                    <a class="filter-btn is-active" href="work.html" data-filter-venue="all">All venues</a>
+                    ${venues.map((venue) => `<a class="filter-btn" href="work.html#venue-${escapeAttr(venue.key.replace(/[^a-z0-9]+/g, '-'))}" data-filter-venue="${escapeAttr(venue.key)}">${escapeHtml(venue.label)}</a>`).join('\n                    ')}
+                </div>
             </div>
             <p class="work-filter-empty" hidden>No shows match these filters.</p>`;
 }
 
 function workPage(shows) {
-  const cards = shows.map((show) => workCardHtml(show, '')).join('\n');
+  const cards = shows.map((show, index) => workCardHtml({ ...show, __lazy: index > 2 }, '')).join('\n');
   const description =
     "Emphasis Films' work — concert films, live streams, touring video, and Steadicam for artists from clubs to stadiums.";
   return `${headHtml({
@@ -407,6 +445,12 @@ function main() {
   patchShowcase('services/live-streaming.html', 'live-streaming', '../');
   patchShowcase('services/concert-films.html', 'concert-films', '../');
   patchShowcase('services/steadicam.html', 'steadicam', '../');
+  ['services/live-streaming.html', 'services/concert-films.html', 'services/steadicam.html'].forEach((rel) => {
+    const html = readFile(rel);
+    if (!html.includes('id="work"')) {
+      writeFile(rel, html.replace('<section class="service-work">', '<section class="service-work" id="work">'));
+    }
+  });
 
   ['services/touring-video.html'].forEach((rel) => {
     writeFile(rel, bumpCss(readFile(rel)));

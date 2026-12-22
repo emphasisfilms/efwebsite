@@ -164,9 +164,31 @@ function youtubeId(url) {
 }
 
 function embedUrlFor(show) {
+  if (show.embed && isNonEmptyString(show.embed.url)) {
+    const id = youtubeId(show.embed.url);
+    if (id) return `https://www.youtube-nocookie.com/embed/${id}`;
+    return show.embed.url.trim();
+  }
   if (show.watch && isNonEmptyString(show.watch.embedUrl)) return show.watch.embedUrl.trim();
   const id = youtubeId(show.watch && show.watch.url);
   return id ? `https://www.youtube-nocookie.com/embed/${id}` : null;
+}
+
+function embedTitleFor(show) {
+  if (show.embed && isNonEmptyString(show.embed.title)) return show.embed.title.trim();
+  if (show.watch && isNonEmptyString(show.watch.label)) return show.watch.label.trim();
+  return `Watch ${show.artist}`;
+}
+
+function heroEmbedHtml(show) {
+  if (!show.embed || !isNonEmptyString(show.embed.url)) return '';
+  const src = embedUrlFor({ embed: show.embed });
+  if (!src) return '';
+  return `    <header class="case-hero case-hero-embed">
+        <div class="case-embed">
+            <iframe src="${escapeAttr(src)}" title="${escapeAttr(embedTitleFor(show))}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+    </header>`;
 }
 
 function publicPath(rel) {
@@ -245,6 +267,8 @@ function headHtml({ title, description, canonical, ogImage, prefix, jsonLd, extr
     <meta property="og:url" content="${escapeAttr(canonical)}">
     <meta property="og:image" content="${escapeAttr(image)}">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="${escapeAttr(title)}">
+    <meta name="twitter:description" content="${escapeAttr(description)}">
     <link rel="icon" type="image/png" sizes="32x32" href="${prefix}assets/images/favicon-32.png">
     <link rel="apple-touch-icon" href="${prefix}assets/images/apple-touch-icon.png">
     <link rel="stylesheet" href="${prefix}css/style.css?v=${CSS_VERSION}">
@@ -254,11 +278,69 @@ function headHtml({ title, description, canonical, ogImage, prefix, jsonLd, extr
 ${ld}${extraHead || ''}</head>`;
 }
 
+function serviceHref(show, prefix) {
+  const types = asArray(show.types);
+  if (types.includes('steadicam')) return `${prefix}services/steadicam.html#work`;
+  if (types.includes('touring-imag')) return `${prefix}services/touring-video.html`;
+  if (types.includes('live-stream')) return `${prefix}services/live-streaming.html#work`;
+  if (types.includes('concert-film')) return `${prefix}services/concert-films.html#work`;
+  return `${prefix}work.html`;
+}
+
+function serviceLabel(show) {
+  const types = asArray(show.types);
+  if (types.includes('steadicam')) return 'Steadicam';
+  if (types.includes('touring-imag')) return 'Touring video';
+  if (types.includes('live-stream')) return 'Live streaming';
+  if (types.includes('concert-film')) return 'Concert films';
+  return 'Work';
+}
+
+function placeName(show) {
+  return show.venue || asArray(show.venues)[0] || show.city || '';
+}
+
+function seoTitleFor(show) {
+  if (isNonEmptyString(show.seoTitle)) return show.seoTitle.trim();
+  const kind = show.cardType || asArray(show.services)[0] || 'production';
+  const place = placeName(show);
+  return `${show.artist} ${kind}${place ? ` at ${place}` : ''} | Emphasis Films`;
+}
+
+function seoDescriptionFor(show) {
+  if (isNonEmptyString(show.seoDescription)) return show.seoDescription.trim();
+  const kind = (show.cardType || asArray(show.services)[0] || 'production').toLowerCase();
+  const place = [placeName(show), show.city].filter(isNonEmptyString).filter((item, i, all) => all.indexOf(item) === i).join(', ');
+  const lead = `${show.artist} ${kind}${place ? ` at ${place}` : ''}.`;
+  const extra = isNonEmptyString(show.roleSummary) ? ` ${show.roleSummary}` : '';
+  const text = `${lead}${extra}`.replace(/\s+/g, ' ').trim();
+  if (text.length <= 158) return text;
+  return `${text.slice(0, 155).replace(/\s+\S*$/, '')}.`;
+}
+
+function venueKey(show) {
+  return placeName(show).toLowerCase();
+}
+
+function relatedShows(show, shows) {
+  const others = shows.filter((item) => item.slug !== show.slug && item.caseStudy);
+  const scored = others.map((item) => {
+    let score = 0;
+    if (venueKey(item) && venueKey(item) === venueKey(show)) score += 2;
+    const shared = asArray(item.types).filter((type) => asArray(show.types).includes(type));
+    if (shared.length) score += 1;
+    return { item, score };
+  }).filter((row) => row.score > 0);
+  scored.sort((a, b) => b.score - a.score || String(a.item.artist).localeCompare(String(b.item.artist)));
+  return scored.slice(0, 3).map((row) => row.item);
+}
+
 function workCardHtml(show, prefix) {
   const img = cardImage(show);
   const cardSrc = img ? derivedCard(img) : null;
   const alt = show.heroAlt || show.artist;
   const venue = show.cardVenue || [show.venue, show.city].filter(isNonEmptyString).join(' · ');
+  const venueFilter = venueKey(show);
   const typeLabel = show.cardType || asArray(show.services).join(' & ');
   const dateLabel = show.showDateLabel || '';
   const types = asArray(show.types).join(' ');
@@ -273,14 +355,15 @@ function workCardHtml(show, prefix) {
   const hrefAttr = href
     ? ` href="${escapeAttr(href)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''}`
     : '';
+  const lazy = show.__lazy ? ' loading="lazy"' : '';
   const media = cardSrc
-    ? `<img src="${prefix}${escapeAttr(cardSrc)}" alt="${escapeAttr(alt)}" width="960" height="540">`
+    ? `<img src="${prefix}${escapeAttr(cardSrc)}" alt="${escapeAttr(alt)}"${lazy} width="960" height="540">`
     : `<div class="work-thumbnail-empty" aria-hidden="true"></div>`;
   const dateHtml = dateLabel
     ? `<span class="work-date">Show date: ${escapeHtml(dateLabel)}</span>`
     : '';
 
-  return `                <${tag}${hrefAttr} class="work-item${cardSrc ? '' : ' work-item-noimage'}" data-types="${escapeAttr(types)}"${years.length ? ` data-years="${years.join(' ')}"` : ''}>
+  return `                <${tag}${hrefAttr} class="work-item${cardSrc ? '' : ' work-item-noimage'}" data-types="${escapeAttr(types)}"${years.length ? ` data-years="${years.join(' ')}"` : ''}${venueFilter ? ` data-venue="${escapeAttr(venueFilter)}"` : ''}>
                     <div class="work-thumbnail">
                         ${media}
                     </div>
@@ -332,6 +415,14 @@ module.exports = {
   caseStudyShows,
   youtubeId,
   embedUrlFor,
+  embedTitleFor,
+  heroEmbedHtml,
+  seoTitleFor,
+  seoDescriptionFor,
+  relatedShows,
+  serviceHref,
+  serviceLabel,
+  venueKey,
   publicPath,
   absUrl,
   imageExists,

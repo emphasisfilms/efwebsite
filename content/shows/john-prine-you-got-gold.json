@@ -5,17 +5,27 @@
   "featured": false,
   "order": 20,
   "galleries": [],
-  "artist": "John Prine — You Got Gold",
+  "artist": "John Prine \u2014 You Got Gold",
   "title": "Celebrating the Life & Songs of John Prine",
-  "cardTitle": "John Prine — You Got Gold",
+  "cardTitle": "John Prine \u2014 You Got Gold",
   "cardVenue": "Six shows, four venues, Nashville",
   "cardType": "Live Stream",
   "city": "Nashville",
-  "venues": ["Ryman Auditorium", "City Winery", "CMA Theater", "Basement East"],
+  "venues": [
+    "Ryman Auditorium",
+    "City Winery",
+    "CMA Theater",
+    "Basement East"
+  ],
   "showDate": "2022-10",
   "showDateLabel": "October 2022",
-  "services": ["Live Stream"],
-  "types": ["live-stream"],
+  "services": [
+    "Live Stream"
+  ],
+  "types": [
+    "live-stream"
+  ],
+  "seoTitle": "John Prine tribute stream in Nashville | Emphasis Films",
   "roleSummary": "Emphasis live streamed all six shows of the weeklong celebration to Mandolin, including both all-star Ryman nights with Bonnie Raitt, Bob Weir, Jason Isbell, Brandi Carlile, Kacey Musgraves, Tyler Childers and others.",
   "sections": [
     {
@@ -53,5 +63,6 @@
       "title": "You Got Gold: A Celebration of John Prine",
       "url": "https://www.undertheradarmag.com/reviews/you_got_gold_a_celebration_of_john_prine"
     }
-  ]
+  ],
+  "seoDescription": "John Prine tribute streams in Nashville. Emphasis live streamed six You Got Gold shows, including both all-star Ryman nights."
 }
