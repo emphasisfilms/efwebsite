@@ -1,0 +1,56 @@
+{
+  "slug": "red-clay-strays-category-10",
+  "draft": false,
+  "caseStudy": true,
+  "featured": true,
+  "featuredOrder": 5,
+  "order": 4,
+  "galleries": [
+    "home",
+    "live-streaming"
+  ],
+  "galleryOrder": {
+    "home": 5,
+    "live-streaming": 5
+  },
+  "artist": "The Red Clay Strays",
+  "title": "Billboard Country Live at Category 10",
+  "cardTitle": "The Red Clay Strays",
+  "cardVenue": "Category 10 \u00b7 Billboard Country Live",
+  "cardType": "Live Stream",
+  "venue": "Category 10",
+  "city": "Nashville",
+  "showDate": "2026-06-04",
+  "showDateLabel": "June 4, 2026",
+  "services": [
+    "Live Stream"
+  ],
+  "types": [
+    "live-stream"
+  ],
+  "roleSummary": "During CMA Fest week, Billboard brought the Red Clay Strays, the CMA's 2025 vocal group of the year, to Category 10 for a headline show. Emphasis produced the multi-camera live stream, which ran on Billboard's channels and Veeps.",
+  "hero": "assets/images/showcase/red-clay-strays.jpg",
+  "heroAlt": "The Red Clay Strays at Category 10",
+  "watch": {
+    "label": "Watch the broadcast",
+    "url": "https://veeps.com/billboard/b11dd1aa-4ea1-47a7-a0c2-7552c10a785a"
+  },
+  "press": [
+    {
+      "publication": "Billboard",
+      "title": "Billboard Country Live Returning to Nashville With Red Clay Strays & Tucker Wetmore",
+      "url": "https://www.billboard.com/music/music-news/2026-billboard-country-live-red-clay-strays-tucker-wetmore-1236233123/"
+    },
+    {
+      "publication": "Country Insider",
+      "title": "The Red Clay Strays, Tucker Wetmore Top Billboard CMA Fest Event",
+      "url": "https://www.countryinsider.com/news/the-red-clay-strays-tucker-wetmore-top-billboard-cma-fest-event/article_85cce649-37fd-4723-8306-30e54aa5c6a7.html"
+    },
+    {
+      "publication": "Veeps",
+      "title": "Watch the broadcast",
+      "url": "https://veeps.com/billboard/b11dd1aa-4ea1-47a7-a0c2-7552c10a785a"
+    }
+  ],
+  "seoDescription": "The Red Clay Strays live stream at Category 10 in Nashville. Emphasis produced the Billboard Country Live broadcast."
+}

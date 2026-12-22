@@ -1,0 +1,68 @@
+{
+  "slug": "john-prine-you-got-gold",
+  "draft": false,
+  "caseStudy": true,
+  "featured": false,
+  "order": 20,
+  "galleries": [],
+  "artist": "John Prine \u2014 You Got Gold",
+  "title": "Celebrating the Life & Songs of John Prine",
+  "cardTitle": "John Prine \u2014 You Got Gold",
+  "cardVenue": "Six shows, four venues, Nashville",
+  "cardType": "Live Stream",
+  "city": "Nashville",
+  "venues": [
+    "Ryman Auditorium",
+    "City Winery",
+    "CMA Theater",
+    "Basement East"
+  ],
+  "showDate": "2022-10",
+  "showDateLabel": "October 2022",
+  "services": [
+    "Live Stream"
+  ],
+  "types": [
+    "live-stream"
+  ],
+  "seoTitle": "John Prine tribute stream in Nashville | Emphasis Films",
+  "roleSummary": "Emphasis live streamed all six shows of the weeklong celebration to Mandolin, including both all-star Ryman nights with Bonnie Raitt, Bob Weir, Jason Isbell, Brandi Carlile, Kacey Musgraves, Tyler Childers and others.",
+  "sections": [
+    {
+      "heading": "You Got Gold",
+      "body": "Emphasis also provided coverage to the crew behind the documentary You Got Gold: A Celebration of John Prine, released by Oh Boy Pictures in 2025."
+    }
+  ],
+  "watch": {
+    "label": "You Got Gold documentary",
+    "url": "https://www.yougotgoldmovie.com/"
+  },
+  "press": [
+    {
+      "publication": "JamBase",
+      "title": "John Prine's Birthday Celebrated at the Ryman",
+      "url": "https://www.jambase.com/article/john-prine-birthday-celebration-bob-weir-bonnie-raitt-jason-isbell-ryman"
+    },
+    {
+      "publication": "Jambands",
+      "title": "Mandolin to Livestream You Got Gold",
+      "url": "https://jambands.com/news/2022/09/06/mandolin-to-livestream-you-got-gold-celebrating-the-life-songs-of-john-prine-event-in-nashville/"
+    },
+    {
+      "publication": "Whiskey Riff",
+      "title": "Weeklong Tribute Show, 'You Got Gold: Celebrating the Life & Songs of John Prine,' Coming To Nashville Next Month",
+      "url": "https://www.whiskeyriff.com/2022/09/06/weeklong-tribute-show-you-got-gold-celebrating-the-life-songs-of-john-prine-coming-to-nashville-next-month/"
+    },
+    {
+      "publication": "Oh Boy Pictures",
+      "title": "You Got Gold: A Celebration of John Prine",
+      "url": "https://www.yougotgoldmovie.com/"
+    },
+    {
+      "publication": "Under the Radar",
+      "title": "You Got Gold: A Celebration of John Prine",
+      "url": "https://www.undertheradarmag.com/reviews/you_got_gold_a_celebration_of_john_prine"
+    }
+  ],
+  "seoDescription": "John Prine tribute streams in Nashville. Emphasis live streamed six You Got Gold shows, including both all-star Ryman nights."
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "daniel-donato-ryman",
+  "draft": false,
+  "caseStudy": true,
+  "featured": false,
+  "order": 30,
+  "galleries": [],
+  "artist": "Daniel Donato",
+  "title": "Ryman headlining debut",
+  "cardTitle": "Daniel Donato",
+  "cardVenue": "Ryman Auditorium and Robert's Western World",
+  "cardType": "Live Stream",
+  "venues": [
+    "Ryman Auditorium",
+    "Robert's Western World"
+  ],
+  "city": "Nashville",
+  "showDate": "2025-08-22",
+  "showDateLabel": "August 22, 2025",
+  "services": [
+    "Live Stream",
+    "Video production"
+  ],
+  "types": [
+    "live-stream"
+  ],
+  "seoTitle": "Daniel Donato live stream and video production | Emphasis Films",
+  "roleSummary": "Emphasis was the video production company for Daniel Donato's headlining debut at the Ryman, live streamed on nugs, and for the late-night set at Robert's Western World that followed.",
+  "sections": [
+    {
+      "heading": "The full day",
+      "body": "A separate behind-the-scenes crew stayed with Donato from rehearsals through the last set, filming interviews along the way."
+    }
+  ],
+  "press": [
+    {
+      "publication": "JamBase",
+      "title": "Daniel Donato Marks Ryman Headlining Debut With Nashville Tripleheader",
+      "url": "https://www.jambase.com/article/daniel-donato-ryman-nashville-grimeys-roberts"
+    },
+    {
+      "publication": "Live For Live Music",
+      "title": "Daniel Donato Plays 3 Shows In 1 Day To Celebrate Ryman Headlining Debut [Videos/Audio]",
+      "url": "https://liveforlivemusic.com/news/daniel-donato-ryman-headlining-debut-8-22-25/"
+    }
+  ],
+  "seoDescription": "Daniel Donato live stream and video production at the Ryman, streamed on nugs, plus the Robert's Western World set."
+}

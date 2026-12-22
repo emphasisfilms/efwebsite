@@ -1,0 +1,56 @@
+{
+  "slug": "ben-rector-delta-center",
+  "draft": false,
+  "caseStudy": true,
+  "featured": true,
+  "featuredOrder": 7,
+  "order": 6,
+  "galleries": [
+    "home"
+  ],
+  "galleryOrder": {
+    "home": 7
+  },
+  "artist": "Ben Rector",
+  "title": "The Richest Man in the World Tour \u2014 Delta Center finale",
+  "cardTitle": "Ben Rector",
+  "cardVenue": "Delta Center",
+  "cardType": "IMAG & Concert Film",
+  "venue": "Delta Center",
+  "showDate": "2025",
+  "showDateEnd": "2025-11-15",
+  "showDateLabel": "Tour, 2025 \u00b7 Delta Center, November 15, 2025",
+  "services": [
+    "IMAG",
+    "Concert Film"
+  ],
+  "types": [
+    "touring-imag",
+    "concert-film"
+  ],
+  "roleSummary": "Emphasis provided the camera package and IMAG direction across the tour, covering every link in the camera chain up to the wall, through the sold-out Delta Center finale. Ben called that night \u201cthe biggest headline show I ever played.\u201d Emphasis also cut the show's live music video.",
+  "hero": "assets/images/showcase/ben-rector.jpg",
+  "heroAlt": "Ben Rector at the Delta Center",
+  "watch": {
+    "label": "Watch the live music video",
+    "url": "https://youtu.be/MDER9EgY-K8?si=jwx0KNDHICKVNJDy"
+  },
+  "press": [
+    {
+      "publication": "Utah Concert Review",
+      "title": "Ben Rector",
+      "url": "https://utahconcertreview.com/ben-rector-2/"
+    },
+    {
+      "publication": "PLSN",
+      "title": "Dayne deHaven and Tyler Shapard Bring Classic Vibe to Ben Rector's current tour",
+      "url": "https://plsn.com/newsroom/all-news/dayne-dehaven-and-tyler-shapard-bring-classic-vibe-to-ben-rectors-current-tour/"
+    },
+    {
+      "publication": "Live Design",
+      "title": "Dayne deHaven And Tyler Shapard Bring Classic Vibe To Ben Rector's Richest Man In The World Tour With CHAUVET Professional",
+      "url": "https://www.livedesignonline.com/news/dayne-dehaven-and-tyler-shapard-bring-classic-vibe-ben-rectors-richest-man-world-tour-chauvet"
+    }
+  ],
+  "seoDescription": "Ben Rector IMAG and concert film at the Delta Center. Emphasis ran the camera package and IMAG through the sold-out finale."
+}

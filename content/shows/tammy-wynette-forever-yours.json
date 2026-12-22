@@ -1,0 +1,72 @@
+{
+  "slug": "tammy-wynette-forever-yours",
+  "draft": false,
+  "caseStudy": true,
+  "featured": true,
+  "featuredOrder": 2,
+  "order": 2,
+  "galleries": [
+    "home"
+  ],
+  "galleryOrder": {
+    "home": 2
+  },
+  "artist": "Tammy Wynette Tribute",
+  "title": "Tammy Wynette: Forever Yours",
+  "cardTitle": "Tammy Wynette Tribute",
+  "cardVenue": "Ryman Auditorium \u00b7 PBS Great Performances",
+  "cardType": "Concert Film",
+  "venue": "Ryman Auditorium",
+  "city": "Nashville",
+  "showDate": "2026-03-30",
+  "showDateLabel": "March 30, 2026",
+  "services": [
+    "Multi-camera video production"
+  ],
+  "types": [
+    "concert-film"
+  ],
+  "seoTitle": "Tammy Wynette tribute at the Ryman | Emphasis Films",
+  "roleSummary": "Wynonna Judd, Ann Wilson, Patty Griffin, Lorrie Morgan and The War and Treaty were among the artists who came to the Ryman on March 30, 2026, to sing Tammy Wynette's songs. Emphasis provided the multi-camera video production.",
+  "sections": [
+    {
+      "heading": "The shoot",
+      "body": "We covered the night with 11 cameras, including two jibs, Steadicam, handhelds and Fujinon Duvo long lenses."
+    },
+    {
+      "heading": "PBS premiere",
+      "body": "The concert premiered on PBS's Great Performances on October 23, 2026. Donald Carr directed the program, a production of TH Entertainment in association with WORKS Entertainment, Concord Originals and Craft Recordings."
+    }
+  ],
+  "embed": {
+    "url": "https://www.youtube.com/watch?v=LCPCwR9Llo8",
+    "title": "A Star-Studded Tribute to Tammy Wynette | FULL CONCERT"
+  },
+  "watch": {
+    "label": "PBS Great Performances",
+    "url": "https://www.pbs.org/wnet/gperf/tammy-wynette-forever-yours-about/18063/"
+  },
+  "press": [
+    {
+      "publication": "Nashville Scene",
+      "title": "Tammy Wynette's Legacy Still Reigns at the Ryman",
+      "url": "https://www.nashvillescene.com/music/thespin/tammy-wynette-s-legacy-still-reigns-at-the-ryman/article_73433a8d-0fff-4657-b126-888a8e97988c.html"
+    },
+    {
+      "publication": "PBS Great Performances",
+      "title": "Tammy Wynette: Forever Yours",
+      "url": "https://www.pbs.org/wnet/gperf/tammy-wynette-forever-yours-about/18063/"
+    },
+    {
+      "publication": "Country Rebel",
+      "title": "PBS's Tammy Wynette Tribute: Full Lineup, Date, & How To Watch",
+      "url": "https://countryrebel.com/pbss-tammy-wynette-tribute-full-lineup-and-date/"
+    },
+    {
+      "publication": "MusicRow",
+      "title": "Tammy Wynette Tribute 'Forever Yours' Set For March 30 At Ryman",
+      "url": "https://musicrow.com/2026/03/tammy-wynette-tribute-forever-yours-set-for-march-30-at-ryman/"
+    }
+  ],
+  "seoDescription": "Tammy Wynette tribute at the Ryman in Nashville. Emphasis provided multi-camera video production for the PBS concert."
+}

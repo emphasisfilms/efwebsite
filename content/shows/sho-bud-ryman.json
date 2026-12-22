@@ -1,0 +1,20 @@
+{
+  "slug": "sho-bud-ryman",
+  "draft": false,
+  "caseStudy": false,
+  "featured": false,
+  "order": 40,
+  "galleries": [],
+  "artist": "Sho-Bud",
+  "title": "Sho-Bud Showcase Live at the Ryman",
+  "cardTitle": "Sho-Bud",
+  "cardVenue": "Ryman Auditorium",
+  "cardType": "Concert Film",
+  "venue": "Ryman Auditorium",
+  "city": "Nashville",
+  "showDate": "2026-10-27",
+  "showDateLabel": "October 27, 2026",
+  "services": ["Concert Film"],
+  "types": ["concert-film"],
+  "roleSummary": "Emphasis filmed the evening at the Ryman, a celebration of the pedal steel and the players who love it."
+}

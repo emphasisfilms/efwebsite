@@ -1,0 +1,23 @@
+{
+  "slug": "jameson-rodgers-the-lyric",
+  "draft": false,
+  "caseStudy": false,
+  "featured": false,
+  "order": 10,
+  "galleries": ["concert-films"],
+  "galleryOrder": { "concert-films": 1 },
+  "artist": "Jameson Rodgers",
+  "title": "The Lyric",
+  "cardTitle": "Jameson Rodgers",
+  "cardVenue": "The Lyric",
+  "cardType": "Concert Film",
+  "venue": "The Lyric",
+  "services": ["Concert Film"],
+  "types": ["concert-film"],
+  "hero": "assets/images/showcase/jameson-rodgers.jpg",
+  "heroAlt": "Jameson Rodgers",
+  "watch": {
+    "label": "Watch",
+    "url": "https://youtu.be/azLzZ7FITts?si=1-elTHMCw72JMPwV"
+  }
+}

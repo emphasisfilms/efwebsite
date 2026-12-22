@@ -1,0 +1,19 @@
+{
+  "slug": "halestorm-brown-county",
+  "draft": false,
+  "caseStudy": false,
+  "featured": false,
+  "order": 15,
+  "galleries": ["concert-films"],
+  "galleryOrder": { "concert-films": 3 },
+  "artist": "Halestorm",
+  "title": "Brown County Music Center",
+  "cardTitle": "Halestorm",
+  "cardVenue": "Brown County Music Center",
+  "cardType": "Concert Film",
+  "venue": "Brown County Music Center",
+  "services": ["Concert Film"],
+  "types": ["concert-film"],
+  "hero": "assets/images/showcase/halestorm.jpg",
+  "heroAlt": "Halestorm"
+}

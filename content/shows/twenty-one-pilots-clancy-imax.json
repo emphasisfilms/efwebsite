@@ -1,0 +1,103 @@
+{
+  "slug": "twenty-one-pilots-clancy-imax",
+  "draft": false,
+  "caseStudy": true,
+  "featured": true,
+  "featuredOrder": 1,
+  "order": 1,
+  "galleries": [
+    "home",
+    "steadicam"
+  ],
+  "galleryOrder": {
+    "home": 1,
+    "steadicam": 1
+  },
+  "artist": "Twenty One Pilots",
+  "title": "More than 100 shows, 2024\u20132026",
+  "cardTitle": "Twenty One Pilots",
+  "cardVenue": "Clancy, Breach, festivals and Ohio Stadium",
+  "cardType": "Steadicam",
+  "venues": [
+    "The Clancy World Tour",
+    "Breach shed run",
+    "2026 festivals",
+    "Mexico City stadium",
+    "Ohio Stadium, Columbus, OH"
+  ],
+  "showDate": "2024",
+  "showDateEnd": "2026-10-17",
+  "showDateLabel": "2024 through 2026",
+  "services": [
+    "Steadicam",
+    "On-stage artist handheld"
+  ],
+  "types": [
+    "steadicam"
+  ],
+  "roleSummary": "Emphasis founder Robert Hubbard was Twenty One Pilots' Steadicam operator from 2024 through 2026, covering more than 100 shows across The Clancy World Tour, the Breach shed run and a full year of festivals.",
+  "sections": [
+    {
+      "heading": "Mexico City, for IMAX",
+      "body": "The tour's sold-out Mexico City stadium show became More Than We Ever Imagined, released in IMAX in February 2026. Hubbard operated Steadicam for the film."
+    },
+    {
+      "heading": "Home to Ohio Stadium",
+      "body": "On October 17, 2026, the band played to 102,000 fans in Columbus, their biggest show ever. Emphasis provided Steadicam and the on-stage artist handheld, working alongside the band on stage and out through the house. The show was shot on the ARRI Live camera package."
+    }
+  ],
+  "hero": "assets/images/showcase/twenty-one-pilots.jpg",
+  "heroAlt": "Twenty One Pilots",
+  "watch": {
+    "label": "More Than We Ever Imagined",
+    "url": "https://www.twentyonepilots.film"
+  },
+  "press": [
+    {
+      "publication": "TPi Magazine",
+      "title": "Twenty One Pilots' crew close out The Clancy World Tour in style",
+      "url": "https://www.tpimagazine.com/twenty-one-pilots-crew-close-out-clancy-world-tour-in-style/"
+    },
+    {
+      "publication": "Billboard",
+      "title": "Twenty One Pilots Announce 'More Than We Ever Imagined' IMAX Concert Film",
+      "url": "https://www.billboard.com/music/rock/twenty-one-pilots-imax-concert-film-mexico-release-date-1236151103/"
+    },
+    {
+      "publication": "Billboard",
+      "title": "Twenty One Pilots Director Talks 'More Than We Ever Imagined' IMAX Film",
+      "url": "https://www.billboard.com/culture/tv-film/twenty-one-pilots-director-more-than-we-ever-imagined-movie-1236180525/"
+    },
+    {
+      "publication": "Billboard",
+      "title": "Live IMAX Film Online Watch Party & Live in Mexico City album news",
+      "url": "https://www.billboard.com/music/rock/twenty-one-pilots-live-film-online-watch-party-live-mexico-lp-1236296630/"
+    },
+    {
+      "publication": "PLSN",
+      "title": "Tyler Shapard and Dayne deHaven Fuel Twenty One Pilots on The Clancy World Tour with CHAUVET Professional",
+      "url": "https://plsn.com/featured/tyler-shapard-and-dayne-dehaven-fuel-twenty-one-pilots-on-the-clancy-world-tour-with-chauvet-professional/"
+    },
+    {
+      "publication": "Billboard",
+      "title": "From Here: Twenty One Pilots Go Big and Come Home With Biggest, Boldest, Longest Show Ever at Hometown Stadium: 12 Best Moments",
+      "url": "https://www.billboard.com/lists/twenty-one-pilots-biggest-show-columbus-12-best-moments/"
+    },
+    {
+      "publication": "PLSN",
+      "title": "District 5's Tyler Shapard and Dayne deHaven Light Twenty One Pilots with CHAUVET Professional",
+      "url": "https://plsn.com/featured/district-5s-tyler-shapard-and-dayne-dehaven-light-twenty-one-pilots-with-chauvet-professional/"
+    },
+    {
+      "publication": "Columbus Dispatch",
+      "title": "Ohio Stadium has hosted bigger stars. None put on a show like Twenty One Pilots",
+      "url": "https://www.dispatch.com/story/entertainment/music/2026/10/18/the-biggest-show-in-twenty-one-pilots-history-paid-tribute-to-columbus/92285599007/"
+    },
+    {
+      "publication": "NBC4 WCMH",
+      "title": "Ohio State marching band performs with Twenty One Pilots",
+      "url": "https://www.nbc4i.com/news/local-news/columbus/ohio-state-marching-band-performs-with-twenty-one-pilots/"
+    }
+  ],
+  "seoDescription": "Twenty One Pilots Steadicam from 2024 through 2026. Robert Hubbard covered more than 100 shows, including Ohio Stadium."
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "brian-culbertson-trilogy-tour",
+  "draft": false,
+  "caseStudy": true,
+  "featured": true,
+  "featuredOrder": 4,
+  "order": 3,
+  "galleries": [
+    "home",
+    "concert-films"
+  ],
+  "galleryOrder": {
+    "home": 4,
+    "concert-films": 5
+  },
+  "artist": "Brian Culbertson",
+  "title": "The Trilogy Tour: Live from Detroit",
+  "cardTitle": "Brian Culbertson",
+  "cardVenue": "The Trilogy Tour \u00b7 Live from Detroit",
+  "cardType": "Concert Film",
+  "venue": "MotorCity Casino",
+  "city": "Detroit",
+  "services": [
+    "Concert Film"
+  ],
+  "types": [
+    "concert-film"
+  ],
+  "roleSummary": "Emphasis was the production company for the concert film. The 18-track capture comes from the 70-show Trilogy Tour and was released in 2025 by BCM Entertainment on 4K Ultra HD and Blu-ray with Dolby Atmos.",
+  "hero": "assets/images/showcase/brian-culbertson.jpg",
+  "heroAlt": "Brian Culbertson \u2014 The Trilogy Tour: Live from Detroit",
+  "watch": {
+    "label": "Watch the official trailer",
+    "url": "https://www.youtube.com/watch?v=EPQJm5SEUvo"
+  },
+  "crew": [
+    {
+      "name": "Robert Hubbard",
+      "role": "Director"
+    }
+  ],
+  "press": [
+    {
+      "publication": "Official press release",
+      "title": "The Trilogy Tour: Live from Detroit",
+      "url": "https://www.brianculbertson.com/the-trilogy-tour-live-press-release"
+    },
+    {
+      "publication": "The Urban Music Scene",
+      "title": "Brian Culbertson to Release \"The Trilogy Tour: Live from Detroit\" (4K Ultra HD + Blu-ray & 2-Disc CD) on April 11th, 2025",
+      "url": "https://news.theurbanmusicscene.com/2025/04/brian-culbertson-to-release-the-trilogy-tour-live-from-detroit/"
+    },
+    {
+      "publication": "Smooth Jazz Daily",
+      "title": "Brian Culbertson \u2013 The Trilogy Tour: Live from Detroit",
+      "url": "https://smoothjazzdaily.wordpress.com/2025/04/04/brian-culbertson-the-trilogy-tour-live-from-detroit-2/"
+    },
+    {
+      "publication": "YouTube",
+      "title": "Official trailer",
+      "url": "https://www.youtube.com/watch?v=EPQJm5SEUvo"
+    }
+  ],
+  "seoDescription": "Brian Culbertson concert film at MotorCity Casino in Detroit. Emphasis was the production company for Live from Detroit."
+}

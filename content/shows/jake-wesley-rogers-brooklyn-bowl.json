@@ -1,0 +1,23 @@
+{
+  "slug": "jake-wesley-rogers-brooklyn-bowl",
+  "draft": false,
+  "caseStudy": false,
+  "featured": false,
+  "order": 16,
+  "galleries": ["concert-films"],
+  "galleryOrder": { "concert-films": 7 },
+  "artist": "Jake Wesley Rogers",
+  "title": "Brooklyn Bowl Nashville",
+  "cardTitle": "Jake Wesley Rogers",
+  "cardVenue": "Brooklyn Bowl Nashville",
+  "cardType": "Concert Film",
+  "venue": "Brooklyn Bowl Nashville",
+  "services": ["Concert Film"],
+  "types": ["concert-film"],
+  "hero": "assets/images/showcase/jake-wesley-rogers.jpg",
+  "heroAlt": "Jake Wesley Rogers at Brooklyn Bowl Nashville",
+  "watch": {
+    "label": "Watch",
+    "url": "https://www.youtube.com/watch?v=JGPSmCxtsMg"
+  }
+}

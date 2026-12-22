@@ -1,0 +1,37 @@
+{
+  "slug": "umphreys-mcgee-the-caverns",
+  "draft": false,
+  "caseStudy": false,
+  "featured": true,
+  "featuredOrder": 6,
+  "order": 5,
+  "galleries": [
+    "home",
+    "live-streaming"
+  ],
+  "galleryOrder": {
+    "home": 6,
+    "live-streaming": 6
+  },
+  "artist": "Umphrey's McGee",
+  "title": "The Caverns",
+  "cardTitle": "Umphrey's McGee",
+  "cardVenue": "The Caverns",
+  "cardType": "Live Stream",
+  "venue": "The Caverns",
+  "city": "Pelham, TN",
+  "showDate": "2026-05-24",
+  "showDateLabel": "May 24, 2026",
+  "services": [
+    "Live Stream"
+  ],
+  "types": [
+    "live-stream"
+  ],
+  "hero": "assets/images/showcase/umphreys-mcgee.jpg",
+  "heroAlt": "Umphrey's McGee at The Caverns",
+  "watch": {
+    "label": "Watch",
+    "url": "https://www.nugs.net/live-download-of-umphreys-mcgee-the-caverns-pelham-tn-05-24-2026-mp3-flac-or-online-music-streaming/48605.html"
+  }
+}

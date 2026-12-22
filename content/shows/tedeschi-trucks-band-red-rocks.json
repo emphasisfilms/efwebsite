@@ -1,0 +1,54 @@
+{
+  "slug": "tedeschi-trucks-band-red-rocks",
+  "draft": false,
+  "caseStudy": true,
+  "featured": true,
+  "featuredOrder": 9,
+  "order": 8,
+  "galleries": [
+    "home",
+    "live-streaming"
+  ],
+  "galleryOrder": {
+    "home": 9,
+    "live-streaming": 2
+  },
+  "artist": "Tedeschi Trucks Band",
+  "title": "Red Rocks on nugs.net",
+  "cardTitle": "Tedeschi Trucks Band",
+  "cardVenue": "Red Rocks",
+  "cardType": "Live Stream & IMAG",
+  "venue": "Red Rocks",
+  "showDate": "2023",
+  "showDateEnd": "2025",
+  "showDateLabel": "2023, 2024 & 2025 runs",
+  "services": [
+    "Live Stream",
+    "IMAG"
+  ],
+  "types": [
+    "live-stream",
+    "touring-imag"
+  ],
+  "roleSummary": "Emphasis provided live stream production and IMAG for Tedeschi Trucks Band's Red Rocks runs in 2023, 2024 and 2025. The streams were broadcast worldwide on nugs.net.",
+  "hero": "assets/images/showcase/tedeschi-trucks-band.jpeg",
+  "heroAlt": "Tedeschi Trucks Band at Red Rocks",
+  "watch": {
+    "label": "Watch",
+    "url": "https://www.youtube.com/live/SgSp1JC8vFI?si=TdKovcpXKZlWjGwX"
+  },
+  "press": [
+    {
+      "publication": "Live For Live Music",
+      "title": "Tedeschi Trucks Band To Livestream Two-Night Red Rocks Run On nugs [Watch]",
+      "url": "https://liveforlivemusic.com/news/tedeschi-trucks-band-livestream-tour-red-rocks-2025-nugs/"
+    },
+    {
+      "publication": "JamBase",
+      "title": "Watch Tedeschi Trucks Band's 2024 Red Rocks Run Live From Colorado",
+      "url": "https://www.jambase.com/article/tedeschi-trucks-band-red-rocks-livestreams"
+    }
+  ],
+  "seoDescription": "Tedeschi Trucks Band live stream and IMAG at Red Rocks. Emphasis covered the 2023, 2024 and 2025 runs for nugs.net.",
+  "seoTitle": "Tedeschi Trucks Band at Red Rocks | Emphasis Films"
+}

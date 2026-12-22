@@ -1,0 +1,23 @@
+{
+  "slug": "american-aquarium-ryman",
+  "draft": false,
+  "caseStudy": false,
+  "featured": false,
+  "order": 12,
+  "galleries": ["live-streaming"],
+  "galleryOrder": { "live-streaming": 4 },
+  "artist": "American Aquarium",
+  "title": "Ryman Auditorium",
+  "cardTitle": "American Aquarium",
+  "cardVenue": "Ryman Auditorium",
+  "cardType": "Live Stream",
+  "venue": "Ryman Auditorium",
+  "services": ["Live Stream"],
+  "types": ["live-stream"],
+  "hero": "assets/images/showcase/american-aquarium.jpg",
+  "heroAlt": "American Aquarium",
+  "watch": {
+    "label": "Watch",
+    "url": "https://youtu.be/9yl9IyM1cp0?si=doxqB9QbAgkMV_nM"
+  }
+}
