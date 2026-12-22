@@ -145,7 +145,65 @@ function validateShow(show, seen) {
     }
   }
 
+  if (show.story) {
+    fail(file, 'story.challenge/approach/result is retired; use optional sections with show-specific headings');
+  }
+
+  asArray(show.sections).forEach((item, i) => {
+    if (!item || !isNonEmptyString(item.heading) || !isNonEmptyString(item.body)) {
+      fail(file, `sections[${i}] needs a heading and body`);
+    }
+  });
+
+  const blocks = [];
+  if (isNonEmptyString(show.roleSummary)) blocks.push(['roleSummary', show.roleSummary]);
+  asArray(show.sections).forEach((item, i) => {
+    if (item && isNonEmptyString(item.body)) blocks.push([`sections[${i}]`, item.body]);
+  });
+  for (let i = 0; i < blocks.length; i += 1) {
+    for (let j = i + 1; j < blocks.length; j += 1) {
+      const score = overlapScore(blocks[i][1], blocks[j][1]);
+      if (score >= 0.45) {
+        fail(file, `${blocks[i][0]} and ${blocks[j][0]} overlap (${score.toFixed(2)}); state each fact once`);
+      }
+    }
+  }
+
+  const crewKeys = new Set();
+  asArray(show.crew).forEach((person, i) => {
+    if (!person) return;
+    const key = `${(person.name || '').trim().toLowerCase()}|${(person.role || '').trim().toLowerCase()}`;
+    if (crewKeys.has(key)) fail(file, `crew[${i}] duplicates another crew line`);
+    crewKeys.add(key);
+    if (isNonEmptyString(person.name)) {
+      const name = person.name.trim().toLowerCase();
+      const prose = blocks.map((block) => block[1].toLowerCase()).join(' ');
+      if (prose.includes(name) && isNonEmptyString(person.role) && prose.includes(person.role.trim().toLowerCase())) {
+        fail(file, `crew[${i}] repeats a name and role already stated in the body`);
+      }
+    }
+  });
+
   scanForbidden(file, show, '');
+}
+
+function words(text) {
+  return String(text)
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .split(/\s+/)
+    .filter((word) => word.length > 3);
+}
+
+function overlapScore(a, b) {
+  const left = new Set(words(a));
+  const right = new Set(words(b));
+  if (!left.size || !right.size) return 0;
+  let shared = 0;
+  left.forEach((word) => {
+    if (right.has(word)) shared += 1;
+  });
+  return shared / Math.min(left.size, right.size);
 }
 
 function main() {

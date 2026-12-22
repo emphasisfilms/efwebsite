@@ -6,7 +6,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SHOWS_DIR = path.join(ROOT, 'content', 'shows');
 const SITE = 'https://www.emphasisfilms.com';
-const CSS_VERSION = '5';
+const CSS_VERSION = '6';
 
 const TYPE_LABELS = {
   'live-stream': 'Live stream',
@@ -274,7 +274,7 @@ function workCardHtml(show, prefix) {
     ? ` href="${escapeAttr(href)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''}`
     : '';
   const media = cardSrc
-    ? `<img src="${prefix}${escapeAttr(cardSrc)}" alt="${escapeAttr(alt)}" loading="lazy" width="960" height="540">`
+    ? `<img src="${prefix}${escapeAttr(cardSrc)}" alt="${escapeAttr(alt)}" width="960" height="540">`
     : `<div class="work-thumbnail-empty" aria-hidden="true"></div>`;
   const dateHtml = dateLabel
     ? `<span class="work-date">Show date: ${escapeHtml(dateLabel)}</span>`

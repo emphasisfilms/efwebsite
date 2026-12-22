@@ -39,7 +39,7 @@ function readFile(rel) {
 }
 
 function bumpCss(html) {
-  return html.replace(/css\/style\.css\?v=\d+/g, 'css/style.css?v=5');
+  return html.replace(/css\/style\.css\?v=\d+/g, 'css/style.css?v=6');
 }
 
 function section(title, body) {
@@ -75,22 +75,11 @@ function factsStrip(show) {
   return `            <dl class="case-facts">${items.join('')}</dl>\n`;
 }
 
-function storyHtml(show) {
-  const story = show.story || {};
-  const parts = [];
-  [
-    ['challenge', 'Challenge'],
-    ['approach', 'Approach'],
-    ['result', 'Result']
-  ].forEach(([key, label]) => {
-    if (isNonEmptyString(story[key])) {
-      parts.push(
-        `<div class="case-story-block"><h3>${label}</h3><p>${escapeHtml(story[key])}</p></div>`
-      );
-    }
-  });
-  if (!parts.length) return '';
-  return `<div class="case-story">${parts.join('')}</div>`;
+function sectionsHtml(show) {
+  return asArray(show.sections)
+    .filter((item) => item && isNonEmptyString(item.heading) && isNonEmptyString(item.body))
+    .map((item) => section(item.heading, `<p class="case-role">${escapeHtml(item.body)}</p>`))
+    .join('\n');
 }
 
 function listHtml(items, render) {
@@ -180,12 +169,11 @@ function caseStudyPage(show, studies) {
   const hero = cardImage(show)
     ? `    <header class="case-hero">
         <img src="../${escapeAttr(show.hero)}" alt="${escapeAttr(show.heroAlt || show.artist)}">
-        <div class="case-hero-overlay"></div>
-        <div class="case-hero-copy container">
-            <p class="case-kicker">${escapeHtml(show.artist)}</p>
-            <h1>${escapeHtml(show.title)}</h1>
-        </div>
-    </header>`
+    </header>
+    <div class="case-title container">
+        <p class="case-kicker">${escapeHtml(show.artist)}</p>
+        <h1>${escapeHtml(show.title)}</h1>
+    </div>`
     : `    <header class="service-hero case-hero-text">
         <div class="container">
             <p class="case-kicker">${escapeHtml(show.artist)}</p>
@@ -196,10 +184,10 @@ function caseStudyPage(show, studies) {
   const body = [];
   body.push(factsStrip(show));
   if (isNonEmptyString(show.roleSummary)) {
-    body.push(section('Role', `<p class="case-role">${escapeHtml(show.roleSummary)}</p>`));
+    body.push(`        <p class="case-role case-intro">${escapeHtml(show.roleSummary)}</p>\n`);
   }
-  const story = storyHtml(show);
-  if (story) body.push(section('The show', story));
+  const sections = sectionsHtml(show);
+  if (sections) body.push(sections);
   const watch = watchHtml(show);
   if (watch) body.push(section('Watch', watch));
   const stills = stillsHtml(show);

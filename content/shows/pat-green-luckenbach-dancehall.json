@@ -3,10 +3,16 @@
   "draft": false,
   "caseStudy": true,
   "featured": true,
-  "featuredOrder": 7,
+  "featuredOrder": 8,
   "order": 7,
-  "galleries": ["home", "concert-films"],
-  "galleryOrder": { "home": 7, "concert-films": 4 },
+  "galleries": [
+    "home",
+    "concert-films"
+  ],
+  "galleryOrder": {
+    "home": 8,
+    "concert-films": 4
+  },
   "artist": "Pat Green",
   "title": "Live at the Luckenbach Dancehall",
   "cardTitle": "Pat Green",
@@ -15,14 +21,14 @@
   "venue": "Luckenbach Dancehall",
   "showDate": "2025-11-07",
   "showDateEnd": "2025-11-08",
-  "showDateLabel": "November 7–8, 2025",
-  "services": ["Concert Film"],
-  "types": ["concert-film"],
-  "roleSummary": "Emphasis handled all video production for the two-night session — a multi-camera concert film capture and promotional content for the live album — and supplied the audio engineer and console that multitracked the recording.",
-  "story": {
-    "approach": "All video production for the two-night session: multi-camera concert film capture and promotional content for the live album. Emphasis also supplied the audio engineer and console that multitracked the recording.",
-    "result": "The first live album at Luckenbach Dancehall since Jerry Jeff Walker."
-  },
+  "showDateLabel": "November 7\u20138, 2025",
+  "services": [
+    "Concert Film"
+  ],
+  "types": [
+    "concert-film"
+  ],
+  "roleSummary": "Emphasis handled all video production for the two-night session: a multi-camera concert film capture and promotional content for the live album. Emphasis also supplied the audio engineer and console that multitracked the recording. It was the first live album at Luckenbach Dancehall since Jerry Jeff Walker.",
   "hero": "assets/images/showcase/pat-green.jpg",
   "heroAlt": "Pat Green at Luckenbach Dancehall",
   "press": [
@@ -33,12 +39,12 @@
     },
     {
       "publication": "CultureMap Austin",
-      "title": "Luckenbach's first live album in decades",
+      "title": "Pat Green to record legendary Texas venue's first live album in 30 years",
       "url": "https://austin.culturemap.com/news/entertainment/pat-green-live-luckenbach-dancehall/"
     },
     {
       "publication": "Tribeza",
-      "title": "Live album announcement",
+      "title": "Pat Green to Record Live Album at Historic Luckenbach Dancehall",
       "url": "https://tribeza.com/events/pat-green-to-record-live-album-at-historic-luckenbach-dancehall/"
     }
   ]

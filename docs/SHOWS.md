@@ -51,8 +51,8 @@ Leave a field out, or use an empty array, when the fact is not verified. Empty s
 | `showDateLabel` | Required when a date is set. This is the **show date**, not a publish date |
 | `services` | Display labels |
 | `types` | Filter keys: `live-stream`, `concert-film`, `touring-imag`, `steadicam` |
-| `roleSummary` | Required for a published case study |
-| `story.challenge`, `story.approach`, `story.result` | Each omitted if empty |
+| `roleSummary` | Required for a published case study. One opening paragraph. |
+| `sections` | Optional. `[{ "heading": "", "body": "" }]`. Use a heading specific to that show. Omit the array when one paragraph is enough. |
 | `gear` | Array of strings |
 | `crew` | `[{ "name": "", "role": "" }]` |
 | `hero`, `heroAlt` | Repo-relative image path |
@@ -87,11 +87,7 @@ A case study is for a show with enough verified material to say what the job was
   "services": [],
   "types": [],
   "roleSummary": "",
-  "story": {
-    "challenge": "",
-    "approach": "",
-    "result": ""
-  },
+  "sections": [],
   "gear": [],
   "crew": [],
   "hero": "",
@@ -107,6 +103,18 @@ A case study is for a show with enough verified material to say what the job was
 ```
 
 Use only facts already confirmed for publication. If a date, credit, or gear list is unknown, leave it empty.
+
+## Writing
+
+Write for production managers, directors, and artist managers. Plain, specific, and short.
+
+- State each fact once in the page body. Each paragraph must add something the previous one did not.
+- Do not use Challenge / Approach / Result headings. If the facts support only one paragraph, publish one paragraph. Do not pad.
+- Do not restate the crew, gear, or services lists in prose, and do not list the same crew credit twice.
+- No marketing adjectives, and no sentence that could describe a different show.
+- Do not invent gear, crew, challenges, quotes, or numbers.
+- Press link titles must be the article headline, not a description of the article.
+- `npm run check` fails when two body blocks on a case study substantially overlap.
 
 ## Vercel
 

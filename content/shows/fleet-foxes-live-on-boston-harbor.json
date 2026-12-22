@@ -3,10 +3,16 @@
   "draft": false,
   "caseStudy": true,
   "featured": true,
-  "featuredOrder": 2,
+  "featuredOrder": 3,
   "order": 2,
-  "galleries": ["home", "concert-films"],
-  "galleryOrder": { "home": 2, "concert-films": 6 },
+  "galleries": [
+    "home",
+    "concert-films"
+  ],
+  "galleryOrder": {
+    "home": 3,
+    "concert-films": 6
+  },
   "artist": "Fleet Foxes",
   "title": "Live on Boston Harbor",
   "cardTitle": "Fleet Foxes",
@@ -16,15 +22,17 @@
   "city": "Boston",
   "showDate": "2022-09",
   "showDateLabel": "September 2022",
-  "services": ["Concert Film", "Live Stream"],
-  "types": ["concert-film", "live-stream"],
-  "roleSummary": "Emphasis filmed the 27-song harborside performance — livestreamed on the autumnal equinox via Mandolin, and later released in full as the concert film Live on Boston Harbor, which also became a live album.",
-  "story": {
-    "approach": "Emphasis filmed the 27-song harborside performance and livestreamed it on the autumnal equinox via Mandolin.",
-    "result": "The performance was later released in full as the concert film Live on Boston Harbor, which also became a live album."
-  },
+  "services": [
+    "Concert Film",
+    "Live Stream"
+  ],
+  "types": [
+    "concert-film",
+    "live-stream"
+  ],
+  "roleSummary": "Emphasis filmed the 27-song harborside performance and livestreamed it on the autumnal equinox via Mandolin. The full show was later released as the concert film Live on Boston Harbor, which also became a live album.",
   "hero": "assets/images/showcase/fleet-foxes.jpg",
-  "heroAlt": "Fleet Foxes — Live on Boston Harbor",
+  "heroAlt": "Fleet Foxes \u2014 Live on Boston Harbor",
   "watch": {
     "label": "Watch the film",
     "url": "https://www.youtube.com/watch?v=-Rju1X6KT-0"

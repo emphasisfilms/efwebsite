@@ -3,18 +3,28 @@
   "draft": false,
   "caseStudy": false,
   "featured": true,
-  "featuredOrder": 9,
+  "featuredOrder": 10,
   "order": 9,
-  "galleries": ["home", "live-streaming"],
-  "galleryOrder": { "home": 9, "live-streaming": 1 },
+  "galleries": [
+    "home",
+    "live-streaming"
+  ],
+  "galleryOrder": {
+    "home": 10,
+    "live-streaming": 1
+  },
   "artist": "Ella Langley",
   "title": "Ryman Auditorium",
   "cardTitle": "Ella Langley",
   "cardVenue": "Ryman Auditorium",
   "cardType": "Live Stream",
   "venue": "Ryman Auditorium",
-  "services": ["Live Stream"],
-  "types": ["live-stream"],
+  "services": [
+    "Live Stream"
+  ],
+  "types": [
+    "live-stream"
+  ],
   "hero": "assets/images/showcase/ella-langley.webp",
   "heroAlt": "Ella Langley",
   "watch": {

@@ -3,26 +3,32 @@
   "draft": false,
   "caseStudy": true,
   "featured": true,
-  "featuredOrder": 4,
+  "featuredOrder": 5,
   "order": 4,
-  "galleries": ["home", "live-streaming"],
-  "galleryOrder": { "home": 4, "live-streaming": 5 },
+  "galleries": [
+    "home",
+    "live-streaming"
+  ],
+  "galleryOrder": {
+    "home": 5,
+    "live-streaming": 5
+  },
   "artist": "The Red Clay Strays",
   "title": "Billboard Country Live at Category 10",
   "cardTitle": "The Red Clay Strays",
-  "cardVenue": "Category 10 · Billboard Country Live",
+  "cardVenue": "Category 10 \u00b7 Billboard Country Live",
   "cardType": "Live Stream",
   "venue": "Category 10",
   "city": "Nashville",
   "showDate": "2026-06-04",
   "showDateLabel": "June 4, 2026",
-  "services": ["Live Stream"],
-  "types": ["live-stream"],
-  "roleSummary": "Emphasis produced the multi-camera live stream of the Red Clay Strays' headline show — the 2025 CMA vocal group of the year, live from Category 10 during CMA Fest week, sponsored by Billboard.",
-  "story": {
-    "approach": "Multi-camera live stream of the headline show.",
-    "result": "Streamed on Billboard's channels and Veeps."
-  },
+  "services": [
+    "Live Stream"
+  ],
+  "types": [
+    "live-stream"
+  ],
+  "roleSummary": "Emphasis produced the multi-camera live stream of the Red Clay Strays' headline show at Category 10 during CMA Fest week. The 2025 CMA vocal group of the year was streamed on Billboard's channels and Veeps. The show was sponsored by Billboard.",
   "hero": "assets/images/showcase/red-clay-strays.jpg",
   "heroAlt": "The Red Clay Strays at Category 10",
   "watch": {

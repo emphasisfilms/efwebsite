@@ -3,10 +3,16 @@
   "draft": false,
   "caseStudy": true,
   "featured": true,
-  "featuredOrder": 8,
+  "featuredOrder": 9,
   "order": 8,
-  "galleries": ["home", "live-streaming"],
-  "galleryOrder": { "home": 8, "live-streaming": 2 },
+  "galleries": [
+    "home",
+    "live-streaming"
+  ],
+  "galleryOrder": {
+    "home": 9,
+    "live-streaming": 2
+  },
   "artist": "Tedeschi Trucks Band",
   "title": "Red Rocks on nugs.net",
   "cardTitle": "Tedeschi Trucks Band",
@@ -16,13 +22,15 @@
   "showDate": "2023",
   "showDateEnd": "2025",
   "showDateLabel": "2023, 2024 & 2025 runs",
-  "services": ["Live Stream", "IMAG"],
-  "types": ["live-stream", "touring-imag"],
-  "roleSummary": "Emphasis provided the live stream production and IMAG for Tedeschi Trucks Band's Red Rocks runs three years running, broadcast worldwide on nugs.net.",
-  "story": {
-    "approach": "Live stream production and IMAG for the Red Rocks runs.",
-    "result": "Broadcast worldwide on nugs.net across the 2023, 2024, and 2025 runs."
-  },
+  "services": [
+    "Live Stream",
+    "IMAG"
+  ],
+  "types": [
+    "live-stream",
+    "touring-imag"
+  ],
+  "roleSummary": "Emphasis provided live stream production and IMAG for Tedeschi Trucks Band's Red Rocks runs in 2023, 2024 and 2025. The streams were broadcast worldwide on nugs.net.",
   "hero": "assets/images/showcase/tedeschi-trucks-band.jpeg",
   "heroAlt": "Tedeschi Trucks Band at Red Rocks",
   "watch": {
@@ -32,12 +40,12 @@
   "press": [
     {
       "publication": "Live For Live Music",
-      "title": "TTB to livestream two-night Red Rocks run on nugs (2025)",
+      "title": "Tedeschi Trucks Band To Livestream Two-Night Red Rocks Run On nugs [Watch]",
       "url": "https://liveforlivemusic.com/news/tedeschi-trucks-band-livestream-tour-red-rocks-2025-nugs/"
     },
     {
       "publication": "JamBase",
-      "title": "Watch TTB's 2024 Red Rocks run live from Colorado",
+      "title": "Watch Tedeschi Trucks Band's 2024 Red Rocks Run Live From Colorado",
       "url": "https://www.jambase.com/article/tedeschi-trucks-band-red-rocks-livestreams"
     }
   ]

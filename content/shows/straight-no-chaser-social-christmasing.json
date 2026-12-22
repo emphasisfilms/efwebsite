@@ -16,12 +16,13 @@
   "showDateLabel": "December 10–20, 2020",
   "services": ["Live Stream"],
   "types": ["live-stream"],
-  "roleSummary": "With touring shut down, Emphasis was the video production company behind Straight No Chaser's pandemic holiday residency — live streaming all ten shows to ticketed audiences at home. That residency began a relationship that continues today: Emphasis has been the video provider for Works Entertainment's live streams, including Straight No Chaser and Home Free, ever since.",
-  "story": {
-    "challenge": "Touring was shut down.",
-    "approach": "Emphasis was the video production company for the ten-show holiday residency, live streaming all ten shows to ticketed audiences at home.",
-    "result": "The residency began a relationship that continues today: Emphasis has been the video provider for Works Entertainment's live streams, including Straight No Chaser and Home Free, ever since."
-  },
+  "roleSummary": "With touring shut down, Emphasis was the video production company for Straight No Chaser's holiday residency and live streamed all ten shows to ticketed audiences at home.",
+  "sections": [
+    {
+      "heading": "Works Entertainment",
+      "body": "Emphasis has been the video provider for Works Entertainment's live streams, including Straight No Chaser and Home Free, since that residency."
+    }
+  ],
   "press": [
     {
       "publication": "WTHR (NBC)",

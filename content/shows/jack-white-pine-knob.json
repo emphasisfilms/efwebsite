@@ -1,0 +1,20 @@
+{
+  "slug": "jack-white-pine-knob",
+  "draft": false,
+  "caseStudy": false,
+  "featured": false,
+  "order": 41,
+  "galleries": [],
+  "artist": "Jack White",
+  "title": "Pine Knob homecoming",
+  "cardTitle": "Jack White",
+  "cardVenue": "Pine Knob Music Theatre",
+  "cardType": "Live Stream",
+  "venue": "Pine Knob Music Theatre",
+  "city": "Clarkston, MI",
+  "showDate": "2026-07-25",
+  "showDateLabel": "July 25, 2026",
+  "services": ["Live Stream"],
+  "types": ["live-stream"],
+  "roleSummary": "Emphasis produced the live stream of Jack White's first-ever headline show at Pine Knob, broadcast in black and white on nugs.net."
+}

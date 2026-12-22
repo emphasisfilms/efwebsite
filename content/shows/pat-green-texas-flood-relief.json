@@ -17,12 +17,7 @@
   "showDateLabel": "July 16, 2025",
   "services": ["Live Stream"],
   "types": ["live-stream"],
-  "roleSummary": "After the July 2025 Hill Country floods took the lives of Pat Green's brother, sister-in-law, and two nephews, Emphasis live streamed the benefit concert from Globe Life Field — free to watch worldwide, with Miranda Lambert, Jon Pardi, and more — helping raise over $1 million for flood relief in a single evening.",
-  "story": {
-    "challenge": "The July 2025 Hill Country floods took the lives of Pat Green's brother, sister-in-law, and two nephews.",
-    "approach": "Emphasis live streamed the benefit concert from Globe Life Field, free to watch worldwide, with Miranda Lambert, Jon Pardi, and more.",
-    "result": "The evening helped raise over $1 million for flood relief."
-  },
+  "roleSummary": "After the July 2025 Hill Country floods took the lives of Pat Green's brother, sister-in-law and two nephews, Emphasis live streamed the benefit from Globe Life Field. The stream was free to watch worldwide, with Miranda Lambert, Jon Pardi and others, and the evening raised over $1 million for flood relief.",
   "hero": "assets/images/showcase/pat-green-benefit.jpg",
   "heroAlt": "Pat Green flood relief benefit at Globe Life Field",
   "watch": {
@@ -42,7 +37,7 @@
     },
     {
       "publication": "Fort Worth Report",
-      "title": "Pat Green uses power of music to fundraise $1M",
+      "title": "Fort Worth's Pat Green uses power of music to fundraise $1M for Texas flood victims",
       "url": "https://fortworthreport.org/2025/07/16/fort-worths-pat-green-uses-power-of-music-to-fundraise-1m-for-texas-flood-victims/"
     },
     {

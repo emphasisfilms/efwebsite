@@ -486,16 +486,17 @@ a.service-card {
 
 .work-item {
     position: relative;
-    display: block;
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
     border-radius: 4px;
-    aspect-ratio: 16 / 9;
     background: var(--color-bg-lighter);
 }
 
 .work-thumbnail {
     width: 100%;
-    height: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
 }
 
 .work-thumbnail img {
@@ -510,12 +511,9 @@ a.service-card {
 }
 
 .work-info {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    padding: 3rem 1.25rem 1.25rem;
-    background: linear-gradient(to top, rgba(10, 10, 10, 0.9), transparent);
+    position: relative;
+    padding: 0.9rem 1.1rem 1.1rem;
+    background: var(--color-bg-lighter);
 }
 
 .work-info h3 {
@@ -531,8 +529,8 @@ a.service-card {
 
 .work-type {
     position: absolute;
-    bottom: 1rem;
-    right: 1rem;
+    top: 0.75rem;
+    right: 0.75rem;
     z-index: 10;
     font-size: 0.6875rem;
     font-weight: 600;
@@ -1178,42 +1176,33 @@ button:focus-visible {
 }
 
 .case-hero {
-    position: relative;
-    min-height: 62vh;
-    display: flex;
-    align-items: flex-end;
-    overflow: hidden;
+    padding-top: 5.5rem;
     background: var(--color-bg);
 }
 
 .case-hero img {
-    position: absolute;
-    inset: 0;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    max-height: 72vh;
+    object-fit: contain;
+    background: #000;
 }
 
-.case-hero-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to top, rgba(10, 10, 10, 0.92), rgba(10, 10, 10, 0.25) 55%, rgba(10, 10, 10, 0.45));
-}
-
-.case-hero-copy {
-    position: relative;
-    z-index: 1;
-    padding-top: 8rem;
-    padding-bottom: 3rem;
+.case-title {
+    padding-top: 2rem;
+    padding-bottom: 0.5rem;
 }
 
 .case-hero-text h1,
-.case-hero-copy h1 {
+.case-title h1 {
     font-size: clamp(2rem, 6vw, 3.6rem);
     font-weight: 700;
     letter-spacing: -0.03em;
     line-height: 1.15;
-    max-width: 18ch;
+    max-width: 22ch;
+}
+
+.case-intro {
+    margin-bottom: 2.25rem;
 }
 
 .case-kicker {
@@ -1390,11 +1379,11 @@ button:focus-visible {
 }
 
 @media (max-width: 700px) {
-    .case-hero {
-        min-height: 52vh;
+    .case-hero img {
+        max-height: 56vh;
     }
 
-    .case-hero-copy h1,
+    .case-title h1,
     .case-hero-text h1 {
         max-width: none;
     }

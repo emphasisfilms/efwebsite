@@ -16,11 +16,13 @@
   "showDateLabel": "October 2022",
   "services": ["Live Stream"],
   "types": ["live-stream"],
-  "roleSummary": "Emphasis live streamed every show of the weeklong celebration to Mandolin — six shows across the Ryman Auditorium, City Winery, the CMA Theater, and Basement East — including both all-star Ryman nights, with Bonnie Raitt, Bob Weir, Jason Isbell, Brandi Carlile, Kacey Musgraves, Tyler Childers, and more — and provided coverage to the crew behind the documentary You Got Gold: A Celebration of John Prine (Oh Boy Pictures, 2025).",
-  "story": {
-    "approach": "Live streamed every show of the weeklong celebration to Mandolin — six shows across four venues — and provided coverage to the crew behind the documentary.",
-    "result": "The documentary You Got Gold: A Celebration of John Prine was released by Oh Boy Pictures in 2025."
-  },
+  "roleSummary": "Emphasis live streamed all six shows of the weeklong celebration to Mandolin, including both all-star Ryman nights with Bonnie Raitt, Bob Weir, Jason Isbell, Brandi Carlile, Kacey Musgraves, Tyler Childers and others.",
+  "sections": [
+    {
+      "heading": "You Got Gold",
+      "body": "Emphasis also provided coverage to the crew behind the documentary You Got Gold: A Celebration of John Prine, released by Oh Boy Pictures in 2025."
+    }
+  ],
   "watch": {
     "label": "You Got Gold documentary",
     "url": "https://www.yougotgoldmovie.com/"
@@ -38,17 +40,17 @@
     },
     {
       "publication": "Whiskey Riff",
-      "title": "Weeklong tribute announcement",
+      "title": "Weeklong Tribute Show, 'You Got Gold: Celebrating the Life & Songs of John Prine,' Coming To Nashville Next Month",
       "url": "https://www.whiskeyriff.com/2022/09/06/weeklong-tribute-show-you-got-gold-celebrating-the-life-songs-of-john-prine-coming-to-nashville-next-month/"
     },
     {
       "publication": "Oh Boy Pictures",
-      "title": "You Got Gold documentary",
+      "title": "You Got Gold: A Celebration of John Prine",
       "url": "https://www.yougotgoldmovie.com/"
     },
     {
       "publication": "Under the Radar",
-      "title": "You Got Gold: A Celebration of John Prine review",
+      "title": "You Got Gold: A Celebration of John Prine",
       "url": "https://www.undertheradarmag.com/reviews/you_got_gold_a_celebration_of_john_prine"
     }
   ]

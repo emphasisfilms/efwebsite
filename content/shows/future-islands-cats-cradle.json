@@ -1,0 +1,24 @@
+{
+  "slug": "future-islands-cats-cradle",
+  "draft": false,
+  "caseStudy": false,
+  "featured": false,
+  "order": 42,
+  "galleries": [],
+  "artist": "Future Islands",
+  "title": "Live From Cat's Cradle",
+  "cardTitle": "Future Islands",
+  "cardVenue": "Cat's Cradle",
+  "cardType": "Live Stream",
+  "venue": "Cat's Cradle",
+  "city": "Carrboro, NC",
+  "showDate": "2026-05-20",
+  "showDateLabel": "May 20, 2026",
+  "services": ["Live Stream"],
+  "types": ["live-stream"],
+  "roleSummary": "Emphasis produced the multi-camera live stream of the final night of Future Islands' three-night Cat's Cradle run.",
+  "watch": {
+    "label": "Watch the broadcast",
+    "url": "https://veeps.com/futureislands/13eb0de0-dadd-4c43-bc93-cdb26a1393c3"
+  }
+}
