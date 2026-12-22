@@ -1,0 +1,191 @@
+#!/usr/bin/env node
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const {
+  ROOT,
+  loadShows,
+  isNonEmptyString,
+  asArray,
+  parseShowDate,
+  ALLOWED_TYPES,
+  imageExists
+} = require('./lib');
+
+const errors = [];
+
+function fail(file, message) {
+  errors.push(`${file}: ${message}`);
+}
+
+function checkUrl(file, field, value) {
+  if (!isNonEmptyString(value)) {
+    fail(file, `${field} is empty`);
+    return;
+  }
+  try {
+    const parsed = new URL(value);
+    if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+      fail(file, `${field} must be http(s): ${value}`);
+    }
+  } catch (err) {
+    fail(file, `${field} is not a valid URL: ${value}`);
+  }
+}
+
+function checkImage(file, field, value) {
+  if (!isNonEmptyString(value)) return;
+  if (value.includes('..') || path.isAbsolute(value)) {
+    fail(file, `${field} must be a repo-relative path: ${value}`);
+    return;
+  }
+  if (!imageExists(value)) {
+    fail(file, `${field} image not found: ${value}`);
+  }
+}
+
+function scanForbidden(file, value, trail) {
+  if (typeof value === 'string') {
+    if (/emphasis\.tv/i.test(value)) {
+      fail(file, `forbidden retired brand name in ${trail}`);
+    }
+    return;
+  }
+  if (Array.isArray(value)) {
+    value.forEach((item, i) => scanForbidden(file, item, `${trail}[${i}]`));
+    return;
+  }
+  if (value && typeof value === 'object') {
+    Object.keys(value).forEach((key) => {
+      if (key.startsWith('__')) return;
+      scanForbidden(file, value[key], trail ? `${trail}.${key}` : key);
+    });
+  }
+}
+
+function validateShow(show, seen) {
+  const file = show.__file || show.slug || '(unknown)';
+
+  if (!isNonEmptyString(show.slug)) fail(file, 'missing required field: slug');
+  if (!isNonEmptyString(show.artist)) fail(file, 'missing required field: artist');
+  if (!isNonEmptyString(show.title)) fail(file, 'missing required field: title');
+
+  if (isNonEmptyString(show.slug)) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(show.slug)) {
+      fail(file, `slug must be lowercase kebab-case: ${show.slug}`);
+    }
+    const expected = `${show.slug}.json`;
+    if (path.basename(file) !== expected) {
+      fail(file, `filename must be ${expected}`);
+    }
+    if (seen.has(show.slug)) fail(file, `duplicate slug: ${show.slug}`);
+    seen.add(show.slug);
+  }
+
+  if (show.draft != null && typeof show.draft !== 'boolean') {
+    fail(file, 'draft must be true or false');
+  }
+  if (show.caseStudy != null && typeof show.caseStudy !== 'boolean') {
+    fail(file, 'caseStudy must be true or false');
+  }
+
+  if (show.showDate) {
+    const parsed = parseShowDate(show.showDate);
+    if (!parsed || parsed.error) fail(file, parsed && parsed.error ? parsed.error : 'bad showDate');
+  }
+  if (show.showDateEnd) {
+    const parsed = parseShowDate(show.showDateEnd);
+    if (!parsed || parsed.error) fail(file, parsed && parsed.error ? `showDateEnd: ${parsed.error}` : 'bad showDateEnd');
+  }
+  if (show.showDate && show.showDateEnd) {
+    const start = parseShowDate(show.showDate);
+    const end = parseShowDate(show.showDateEnd);
+    if (start && end && !start.error && !end.error) {
+      const a = start.year * 10000 + start.month * 100 + start.day;
+      const b = end.year * 10000 + end.month * 100 + end.day;
+      if (b < a) fail(file, 'showDateEnd is before showDate');
+    }
+  }
+  if ((show.showDate || show.showDateEnd) && !isNonEmptyString(show.showDateLabel)) {
+    fail(file, 'showDateLabel is required when a show date is set');
+  }
+
+  asArray(show.types).forEach((type) => {
+    if (!ALLOWED_TYPES.includes(type)) {
+      fail(file, `unknown type "${type}" (use ${ALLOWED_TYPES.join(', ')})`);
+    }
+  });
+
+  checkImage(file, 'hero', show.hero);
+  asArray(show.stills).forEach((still, i) => {
+    if (!still || !isNonEmptyString(still.src)) {
+      fail(file, `stills[${i}] is missing src`);
+      return;
+    }
+    checkImage(file, `stills[${i}].src`, still.src);
+  });
+
+  if (show.watch) {
+    if (show.watch.url) checkUrl(file, 'watch.url', show.watch.url);
+    if (show.watch.embedUrl) checkUrl(file, 'watch.embedUrl', show.watch.embedUrl);
+  }
+
+  asArray(show.press).forEach((item, i) => {
+    if (!item || !isNonEmptyString(item.url)) {
+      fail(file, `press[${i}] is missing url`);
+      return;
+    }
+    checkUrl(file, `press[${i}].url`, item.url);
+  });
+
+  if (show.caseStudy === true && show.draft !== true) {
+    if (!isNonEmptyString(show.roleSummary)) {
+      fail(file, 'caseStudy shows need roleSummary');
+    }
+  }
+
+  scanForbidden(file, show, '');
+}
+
+function main() {
+  const shows = loadShows();
+  if (!shows.length) {
+    console.error('No show files found in content/shows');
+    process.exit(1);
+  }
+
+  const seen = new Set();
+  shows.forEach((show) => {
+    try {
+      validateShow(show, seen);
+    } catch (err) {
+      fail(show.__file, err.message);
+    }
+  });
+
+  const contentDir = path.join(ROOT, 'content');
+  const walk = (dir) => {
+    fs.readdirSync(dir).forEach((name) => {
+      const full = path.join(dir, name);
+      if (fs.statSync(full).isDirectory()) walk(full);
+      else if (/\.(json|md|txt)$/i.test(name)) {
+        const text = fs.readFileSync(full, 'utf8');
+        if (/emphasis\.tv/i.test(text)) {
+          fail(path.relative(ROOT, full), 'forbidden retired brand name');
+        }
+      }
+    });
+  };
+  if (fs.existsSync(contentDir)) walk(contentDir);
+
+  if (errors.length) {
+    console.error(`Validation failed (${errors.length}):`);
+    errors.forEach((line) => console.error(`  - ${line}`));
+    process.exit(1);
+  }
+
+  console.log(`Validated ${shows.length} show file(s).`);
+}
+
+main();

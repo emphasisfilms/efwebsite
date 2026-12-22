@@ -1,0 +1,37 @@
+{
+  "slug": "straight-no-chaser-social-christmasing",
+  "draft": false,
+  "caseStudy": true,
+  "featured": false,
+  "order": 21,
+  "galleries": [],
+  "artist": "Straight No Chaser",
+  "title": "Social Christmasing",
+  "cardTitle": "Straight No Chaser",
+  "cardVenue": "The Theater at MGM National Harbor",
+  "cardType": "Live Stream",
+  "venue": "The Theater at MGM National Harbor",
+  "showDate": "2020-12-10",
+  "showDateEnd": "2020-12-20",
+  "showDateLabel": "December 10–20, 2020",
+  "services": ["Live Stream"],
+  "types": ["live-stream"],
+  "roleSummary": "With touring shut down, Emphasis was the video production company behind Straight No Chaser's pandemic holiday residency — live streaming all ten shows to ticketed audiences at home. That residency began a relationship that continues today: Emphasis has been the video provider for Works Entertainment's live streams, including Straight No Chaser and Home Free, ever since.",
+  "story": {
+    "challenge": "Touring was shut down.",
+    "approach": "Emphasis was the video production company for the ten-show holiday residency, live streaming all ten shows to ticketed audiences at home.",
+    "result": "The residency began a relationship that continues today: Emphasis has been the video provider for Works Entertainment's live streams, including Straight No Chaser and Home Free, ever since."
+  },
+  "press": [
+    {
+      "publication": "WTHR (NBC)",
+      "title": "Straight No Chaser announces virtual shows for the holidays",
+      "url": "https://www.wthr.com/article/entertainment/music/straight-no-chaser-announces-virtual-shows-for-the-holidays/531-310bed04-8763-4d62-8ed1-9da228509b81"
+    },
+    {
+      "publication": "JamBase",
+      "title": "Social Christmasing livestream listing",
+      "url": "https://www.jambase.com/livestreams/straight-no-chaser-20201220"
+    }
+  ]
+}

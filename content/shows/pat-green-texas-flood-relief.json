@@ -1,0 +1,54 @@
+{
+  "slug": "pat-green-texas-flood-relief",
+  "draft": false,
+  "caseStudy": true,
+  "featured": false,
+  "order": 17,
+  "galleries": ["live-streaming"],
+  "galleryOrder": { "live-streaming": 7 },
+  "artist": "Pat Green & Friends",
+  "title": "Texas Flood Relief at Globe Life Field",
+  "cardTitle": "Pat Green & Friends",
+  "cardVenue": "Globe Life Field · Texas Flood Relief",
+  "cardType": "Benefit Live Stream",
+  "venue": "Globe Life Field",
+  "city": "Arlington, TX",
+  "showDate": "2025-07-16",
+  "showDateLabel": "July 16, 2025",
+  "services": ["Live Stream"],
+  "types": ["live-stream"],
+  "roleSummary": "After the July 2025 Hill Country floods took the lives of Pat Green's brother, sister-in-law, and two nephews, Emphasis live streamed the benefit concert from Globe Life Field — free to watch worldwide, with Miranda Lambert, Jon Pardi, and more — helping raise over $1 million for flood relief in a single evening.",
+  "story": {
+    "challenge": "The July 2025 Hill Country floods took the lives of Pat Green's brother, sister-in-law, and two nephews.",
+    "approach": "Emphasis live streamed the benefit concert from Globe Life Field, free to watch worldwide, with Miranda Lambert, Jon Pardi, and more.",
+    "result": "The evening helped raise over $1 million for flood relief."
+  },
+  "hero": "assets/images/showcase/pat-green-benefit.jpg",
+  "heroAlt": "Pat Green flood relief benefit at Globe Life Field",
+  "watch": {
+    "label": "Watch the stream",
+    "url": "https://www.youtube.com/watch?v=1FRpUE9Gv88"
+  },
+  "press": [
+    {
+      "publication": "WFAA (ABC)",
+      "title": "Pat Green raises $1M during livestream concert for Texas flood relief",
+      "url": "https://www.wfaa.com/article/news/local/texas-country-singer-pat-green-live-streamed-concert-at-globe-life-field-to-benefit-flood-victims/287-ffea77df-bbaf-45ab-8cc4-0647b769b6e6"
+    },
+    {
+      "publication": "KERA News",
+      "title": "Turn the sorrow into some bright light",
+      "url": "https://www.keranews.org/arts-culture/2025-07-16/turn-the-sorrow-into-some-bright-light-pat-green-holds-concert-for-texas-flood-victims"
+    },
+    {
+      "publication": "Fort Worth Report",
+      "title": "Pat Green uses power of music to fundraise $1M",
+      "url": "https://fortworthreport.org/2025/07/16/fort-worths-pat-green-uses-power-of-music-to-fundraise-1m-for-texas-flood-victims/"
+    },
+    {
+      "publication": "YouTube",
+      "title": "Watch the stream",
+      "url": "https://www.youtube.com/watch?v=1FRpUE9Gv88"
+    }
+  ]
+}

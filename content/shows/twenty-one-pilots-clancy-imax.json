@@ -1,0 +1,81 @@
+{
+  "slug": "twenty-one-pilots-clancy-imax",
+  "draft": false,
+  "caseStudy": true,
+  "featured": true,
+  "featuredOrder": 1,
+  "order": 1,
+  "galleries": ["home", "steadicam"],
+  "galleryOrder": { "home": 1, "steadicam": 1 },
+  "artist": "Twenty One Pilots",
+  "title": "The Clancy World Tour, More Than We Ever Imagined & Ohio Stadium",
+  "cardTitle": "Twenty One Pilots",
+  "cardVenue": "Clancy tour, IMAX film & Ohio Stadium",
+  "cardType": "Steadicam",
+  "venues": [
+    "The Clancy World Tour, closing at London's O2 Arena",
+    "Mexico City stadium",
+    "Ohio Stadium, Columbus, OH"
+  ],
+  "showDate": "2024",
+  "showDateEnd": "2026-10-17",
+  "showDateLabel": "The Clancy World Tour, 2024–2025 · Ohio Stadium, October 17, 2026",
+  "services": ["Steadicam", "On-stage artist handheld"],
+  "types": ["steadicam"],
+  "roleSummary": "At the sold-out hometown show at Ohio Stadium, Columbus, OH, on October 17, 2026, Emphasis founder Robert Hubbard operated Steadicam. He and the Emphasis-provided on-stage artist handheld operator were the only two camera operators permitted on stage, moving with the artists on stage and in the house. Hubbard was also the Steadicam operator for all 73 shows of The Clancy World Tour — closing at London's O2 Arena — and for More Than We Ever Imagined, the IMAX concert film shot before a sold-out stadium crowd in Mexico City.",
+  "story": {
+    "approach": "At Ohio Stadium, Robert Hubbard operated Steadicam and Emphasis provided the on-stage artist handheld camera. Those two operators were the only camera operators permitted on stage, moving with the artists on stage and in the house. The Ohio Stadium show was shot on the ARRI Live camera package. Separately, Hubbard operated Steadicam for all 73 shows of The Clancy World Tour and for the IMAX concert film More Than We Ever Imagined.",
+    "result": "Twenty One Pilots played Ohio Stadium for 102,000 fans, their biggest show ever, per Billboard. The Clancy World Tour closed at London's O2 Arena. The IMAX concert film was shot before a sold-out stadium crowd in Mexico City and released February 2026."
+  },
+  "gear": [
+    "Ohio Stadium was shot on the ARRI Live camera package"
+  ],
+  "hero": "assets/images/showcase/twenty-one-pilots.jpg",
+  "heroAlt": "Twenty One Pilots",
+  "watch": {
+    "label": "More Than We Ever Imagined",
+    "url": "https://www.twentyonepilots.film"
+  },
+  "crew": [
+    { "name": "Robert Hubbard", "role": "Steadicam operator, Ohio Stadium" },
+    { "role": "On-stage artist handheld operator, Ohio Stadium" },
+    { "name": "Robert Hubbard", "role": "Steadicam operator, The Clancy World Tour and More Than We Ever Imagined" }
+  ],
+  "press": [
+    {
+      "publication": "TPi Magazine",
+      "title": "Cover story, issue #288: Twenty One Pilots' crew close out The Clancy World Tour in style",
+      "url": "https://www.tpimagazine.com/twenty-one-pilots-crew-close-out-clancy-world-tour-in-style/"
+    },
+    {
+      "publication": "Billboard",
+      "title": "Twenty One Pilots Announce 'More Than We Ever Imagined' IMAX Concert Film",
+      "url": "https://www.billboard.com/music/rock/twenty-one-pilots-imax-concert-film-mexico-release-date-1236151103/"
+    },
+    {
+      "publication": "Billboard",
+      "title": "Twenty One Pilots Director Talks 'More Than We Ever Imagined' IMAX Film",
+      "url": "https://www.billboard.com/culture/tv-film/twenty-one-pilots-director-more-than-we-ever-imagined-movie-1236180525/"
+    },
+    {
+      "publication": "Billboard",
+      "title": "Live IMAX Film Online Watch Party & Live in Mexico City album news",
+      "url": "https://www.billboard.com/music/rock/twenty-one-pilots-live-film-online-watch-party-live-mexico-lp-1236296630/"
+    },
+    {
+      "publication": "PLSN",
+      "title": "The Clancy World Tour production design",
+      "url": "https://plsn.com/featured/tyler-shapard-and-dayne-dehaven-fuel-twenty-one-pilots-on-the-clancy-world-tour-with-chauvet-professional/"
+    },
+    {
+      "publication": "Billboard",
+      "title": "Biggest show, Columbus",
+      "url": "https://www.billboard.com/lists/twenty-one-pilots-biggest-show-columbus-12-best-moments/"
+    },
+    {
+      "publication": "PLSN",
+      "title": "Twenty One Pilots lighting",
+      "url": "https://plsn.com/featured/district-5s-tyler-shapard-and-dayne-dehaven-light-twenty-one-pilots-with-chauvet-professional/"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "brian-culbertson-trilogy-tour",
+  "draft": false,
+  "caseStudy": true,
+  "featured": true,
+  "featuredOrder": 3,
+  "order": 3,
+  "galleries": ["home", "concert-films"],
+  "galleryOrder": { "home": 3, "concert-films": 5 },
+  "artist": "Brian Culbertson",
+  "title": "The Trilogy Tour: Live from Detroit",
+  "cardTitle": "Brian Culbertson",
+  "cardVenue": "The Trilogy Tour · Live from Detroit",
+  "cardType": "Concert Film",
+  "venue": "MotorCity Casino",
+  "city": "Detroit",
+  "services": ["Concert Film"],
+  "types": ["concert-film"],
+  "roleSummary": "Emphasis was the production company for the concert film — directed by Emphasis founder Robert Hubbard, as credited in the official release. An 18-track capture from the 70-show Trilogy Tour, released on 4K Ultra HD + Blu-ray with Dolby Atmos.",
+  "story": {
+    "approach": "Emphasis was the production company for the concert film, directed by Robert Hubbard.",
+    "result": "An 18-track capture from the 70-show Trilogy Tour, released in 2025 on 4K Ultra HD + Blu-ray with Dolby Atmos by BCM Entertainment."
+  },
+  "hero": "assets/images/showcase/brian-culbertson.jpg",
+  "heroAlt": "Brian Culbertson — The Trilogy Tour: Live from Detroit",
+  "watch": {
+    "label": "Watch the official trailer",
+    "url": "https://www.youtube.com/watch?v=EPQJm5SEUvo"
+  },
+  "crew": [
+    { "name": "Robert Hubbard", "role": "Director" }
+  ],
+  "credits": [
+    "Director: Robert Hubbard, as credited in the official release"
+  ],
+  "press": [
+    {
+      "publication": "Official press release",
+      "title": "The Trilogy Tour: Live from Detroit — Director: Robert Hubbard",
+      "url": "https://www.brianculbertson.com/the-trilogy-tour-live-press-release"
+    },
+    {
+      "publication": "The Urban Music Scene",
+      "title": "Release announcement",
+      "url": "https://news.theurbanmusicscene.com/2025/04/brian-culbertson-to-release-the-trilogy-tour-live-from-detroit/"
+    },
+    {
+      "publication": "Smooth Jazz Daily",
+      "title": "Release coverage",
+      "url": "https://smoothjazzdaily.wordpress.com/2025/04/04/brian-culbertson-the-trilogy-tour-live-from-detroit-2/"
+    },
+    {
+      "publication": "YouTube",
+      "title": "Official trailer",
+      "url": "https://www.youtube.com/watch?v=EPQJm5SEUvo"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "remi-wolf-the-eastern",
+  "draft": false,
+  "caseStudy": false,
+  "featured": false,
+  "order": 11,
+  "galleries": ["live-streaming"],
+  "galleryOrder": { "live-streaming": 3 },
+  "artist": "Remi Wolf",
+  "title": "The Eastern",
+  "cardTitle": "Remi Wolf",
+  "cardVenue": "The Eastern",
+  "cardType": "Live Stream",
+  "venue": "The Eastern",
+  "services": ["Live Stream"],
+  "types": ["live-stream"],
+  "hero": "assets/images/showcase/remi-wolf.jpg",
+  "heroAlt": "Remi Wolf",
+  "watch": {
+    "label": "Watch",
+    "url": "https://youtu.be/XO6K6K4sOj0?si=bIAojPvcJ7Cjzr83"
+  }
+}

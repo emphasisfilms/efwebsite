@@ -1,0 +1,18 @@
+{
+  "slug": "the-revivalists-ryman",
+  "draft": false,
+  "caseStudy": false,
+  "featured": false,
+  "order": 13,
+  "galleries": [],
+  "artist": "The Revivalists",
+  "title": "Ryman Auditorium",
+  "cardTitle": "The Revivalists",
+  "cardVenue": "Ryman Auditorium",
+  "cardType": "Live Stream",
+  "venue": "Ryman Auditorium",
+  "services": ["Live Stream"],
+  "types": ["live-stream"],
+  "hero": "assets/images/showcase/the-revivalists.jpg",
+  "heroAlt": "The Revivalists"
+}

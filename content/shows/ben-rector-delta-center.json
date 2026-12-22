@@ -1,0 +1,49 @@
+{
+  "slug": "ben-rector-delta-center",
+  "draft": false,
+  "caseStudy": true,
+  "featured": true,
+  "featuredOrder": 6,
+  "order": 6,
+  "galleries": ["home"],
+  "galleryOrder": { "home": 6 },
+  "artist": "Ben Rector",
+  "title": "The Richest Man in the World Tour — Delta Center finale",
+  "cardTitle": "Ben Rector",
+  "cardVenue": "Delta Center",
+  "cardType": "IMAG & Concert Film",
+  "venue": "Delta Center",
+  "showDate": "2025",
+  "showDateEnd": "2025-11-15",
+  "showDateLabel": "Tour, 2025 · Delta Center, November 15, 2025",
+  "services": ["IMAG", "Concert Film"],
+  "types": ["touring-imag", "concert-film"],
+  "roleSummary": "Emphasis provided the camera package and IMAG direction across the tour — every link in the camera chain up to the wall — through the sold-out arena finale Ben called “the biggest headline show I ever played.” We also cut the show's live music video.",
+  "story": {
+    "approach": "Camera package and IMAG direction across the tour, covering every link in the camera chain up to the wall.",
+    "result": "The tour closed with a sold-out arena finale at the Delta Center. Emphasis also cut the show's live music video."
+  },
+  "hero": "assets/images/showcase/ben-rector.jpg",
+  "heroAlt": "Ben Rector at the Delta Center",
+  "watch": {
+    "label": "Watch the live music video",
+    "url": "https://youtu.be/MDER9EgY-K8?si=jwx0KNDHICKVNJDy"
+  },
+  "press": [
+    {
+      "publication": "Utah Concert Review",
+      "title": "The Delta Center show, reviewed",
+      "url": "https://utahconcertreview.com/ben-rector-2/"
+    },
+    {
+      "publication": "PLSN",
+      "title": "Tour production design",
+      "url": "https://plsn.com/newsroom/all-news/dayne-dehaven-and-tyler-shapard-bring-classic-vibe-to-ben-rectors-current-tour/"
+    },
+    {
+      "publication": "Live Design",
+      "title": "Tour design profile",
+      "url": "https://www.livedesignonline.com/news/dayne-dehaven-and-tyler-shapard-bring-classic-vibe-ben-rectors-richest-man-world-tour-chauvet"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "emphasis-films-website",
+  "private": true,
+  "description": "Static site for Emphasis Films. Show pages are generated from content/shows.",
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "build": "node scripts/validate.js && node scripts/build.js",
+    "optimize": "python3 scripts/optimize-images.py",
+    "check": "node scripts/validate.js && node scripts/build.js && node scripts/check-links.js"
+  }
+}

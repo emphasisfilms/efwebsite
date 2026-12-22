@@ -1,0 +1,54 @@
+{
+  "slug": "fleet-foxes-live-on-boston-harbor",
+  "draft": false,
+  "caseStudy": true,
+  "featured": true,
+  "featuredOrder": 2,
+  "order": 2,
+  "galleries": ["home", "concert-films"],
+  "galleryOrder": { "home": 2, "concert-films": 6 },
+  "artist": "Fleet Foxes",
+  "title": "Live on Boston Harbor",
+  "cardTitle": "Fleet Foxes",
+  "cardVenue": "Live on Boston Harbor",
+  "cardType": "Concert Film",
+  "venue": "Leader Bank Pavilion",
+  "city": "Boston",
+  "showDate": "2022-09",
+  "showDateLabel": "September 2022",
+  "services": ["Concert Film", "Live Stream"],
+  "types": ["concert-film", "live-stream"],
+  "roleSummary": "Emphasis filmed the 27-song harborside performance — livestreamed on the autumnal equinox via Mandolin, and later released in full as the concert film Live on Boston Harbor, which also became a live album.",
+  "story": {
+    "approach": "Emphasis filmed the 27-song harborside performance and livestreamed it on the autumnal equinox via Mandolin.",
+    "result": "The performance was later released in full as the concert film Live on Boston Harbor, which also became a live album."
+  },
+  "hero": "assets/images/showcase/fleet-foxes.jpg",
+  "heroAlt": "Fleet Foxes — Live on Boston Harbor",
+  "watch": {
+    "label": "Watch the film",
+    "url": "https://www.youtube.com/watch?v=-Rju1X6KT-0"
+  },
+  "press": [
+    {
+      "publication": "Exclaim!",
+      "title": "Fleet Foxes Share Full-Length Concert Film",
+      "url": "https://exclaim.ca/music/article/fleet_foxes_share_full-length_concert_film"
+    },
+    {
+      "publication": "Consequence",
+      "title": "Fleet Foxes share two-hour livestream concert",
+      "url": "https://consequence.net/2022/12/fleet-foxes-live-on-boston-harbor-livestream/"
+    },
+    {
+      "publication": "Treble",
+      "title": "Watch a complete Fleet Foxes performance from the Shore tour",
+      "url": "https://www.treblezine.com/fleet-foxes-boston-harbor-live-show-stream/"
+    },
+    {
+      "publication": "YouTube",
+      "title": "Watch the film",
+      "url": "https://www.youtube.com/watch?v=-Rju1X6KT-0"
+    }
+  ]
+}

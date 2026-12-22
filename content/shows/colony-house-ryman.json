@@ -1,0 +1,19 @@
+{
+  "slug": "colony-house-ryman",
+  "draft": false,
+  "caseStudy": false,
+  "featured": false,
+  "order": 14,
+  "galleries": ["concert-films"],
+  "galleryOrder": { "concert-films": 2 },
+  "artist": "Colony House",
+  "title": "Ryman Auditorium",
+  "cardTitle": "Colony House",
+  "cardVenue": "Ryman Auditorium",
+  "cardType": "Concert Film",
+  "venue": "Ryman Auditorium",
+  "services": ["Concert Film"],
+  "types": ["concert-film"],
+  "hero": "assets/images/showcase/colony-house.jpg",
+  "heroAlt": "Colony House"
+}
